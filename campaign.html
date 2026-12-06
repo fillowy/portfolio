@@ -44,6 +44,18 @@
     .project-context { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin: 0; padding-block: 21px; border-bottom: 1px solid var(--border); }
     .project-context dt { font-size: .78rem; color: var(--muted); font-weight: 700; }
     .project-context dd { margin: 3px 0 0; font-weight: 650; }
+    .case-summary { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1px; margin-top: 14px; background: var(--border); border: 1px solid var(--border); border-radius: 7px; overflow: hidden; }
+    .case-summary div { background: var(--paper); padding: clamp(9px, 2vw, 19px); }
+    .case-summary strong, .case-summary span { display: block; }
+    .case-summary strong { font-size: clamp(1.06rem, 3vw, 1.8rem); line-height: 1.2; }
+    .case-summary span { margin-top: 4px; color: var(--muted); font-size: clamp(.72rem, 1.6vw, .85rem); }
+    .cover-pairs { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin: 16px 0; }
+    .cover-example { position: relative; isolation: isolate; display: grid; align-content: end; min-height: clamp(115px, 22vw, 224px); margin: 0; padding: clamp(10px, 2vw, 20px); border-radius: 6px; overflow: hidden; color: white; background: var(--ink); }
+    .cover-example img, .cover-example::after { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .cover-example img { object-fit: cover; object-position: center 55%; z-index: -2; }
+    .cover-example::after { content: ""; background: linear-gradient(0deg,#23243a 1%,#23243a82 58%,transparent); z-index: -1; }
+    .cover-example b { font-size: clamp(.95rem, 2.3vw, 1.65rem); line-height: 1.2; }
+    .cover-example figcaption { margin-top: 4px; color: #fff7ef; font-size: .74rem; }
     .toc { display: flex; flex-wrap: wrap; gap: 8px 20px; padding-block: 15px; font-size: .9rem; }
     section { padding-block: clamp(25px, 5vw, 52px); border-bottom: 1px solid var(--border); }
     section > h2 { margin-bottom: 18px; }
@@ -99,7 +111,7 @@
 <body>
 <header class="top wrap" id="top">
   <a href="./">← 포트폴리오 홈</a>
-  <span>가상 브랜드 · 가상 크리에이터 · 모의 광고</span>
+  <span>모의 프로젝트 · 집행 기록과 성과는 시뮬레이션</span>
 </header>
 <main>
   <div class="hero" aria-labelledby="ad-title">
@@ -116,9 +128,23 @@
       <div><dt>협업 계정</dt><dd lang="zh-CN">柚宁的早八化妆台 · 虚构账号</dd></div>
       <div><dt>집행 범위</dt><dd>중국 본토 샤오홍슈 · 25초 광고 · 21일</dd></div>
     </dl>
+    <div class="case-summary" aria-label="21일 모의 집행 주요 수치">
+      <div><strong>50,000회</strong><span>유료 노출 · 두 소재 합계</span></div>
+      <div><strong>231회</strong><span>저장 · 전체 저장률 3.85%</span></div>
+      <div><strong>+18.2%</strong><span>A의 상대 열람률 개선 · B 대비</span></div>
+    </div>
     <nav class="toc" aria-label="광고 사례 목차">
+      <a href="#brief">과제와 내 역할</a>
       <a href="#ad">게시물 원고</a><a href="#shoot">영상 콘티</a><a href="#creator">협업 브리프</a><a href="#launch">일정·예산</a><a href="#report">모의 리포트</a>
     </nav>
+
+    <section id="brief">
+      <h2>첫 만남에서 저장할 이유를 만들다</h2>
+      <div class="duo">
+        <div class="card"><h3>브랜드 과제와 고객</h3><p>중국 본토에 처음 선보이는 가상 밀크 토너다. 인지도가 낮은 단계에서 제품명만 전면에 내세우면 사용 맥락을 전달하기 어렵다고 판단했다. 출근 전 화장 순서를 찾아보는 23~32세 직장인을 핵심 고객으로 설정했다.</p><p><b>가설</b>　‘아침 출근 전’이라는 상황을 표지에 쓰면 일반 사용법 문구보다 열람률이 높고, 실제 사용량 컷은 저장할 이유를 만든다.</p></div>
+        <div class="card"><h3>내 담당 범위와 산출물</h3><p>타깃과 메시지 설정, 크리에이터 브리프, 간체 중국어 광고 카피, 25초 콘티, 표지 2안과 모의 집행 리포트를 직접 구성했다. 크리에이터의 출연·촬영과 매체 운영은 사례 속 협업 역할로 설정했다.</p><p><b>목표</b>　7일 유료 테스트에서 표지 A의 열람률이 B보다 15% 이상 높고 A의 저장률이 4% 이상이면, 남은 ¥500을 A에 배정한다.</p></div>
+      </div>
+    </section>
 
     <section id="ad">
       <h2>샤오홍슈 게시물 원고</h2>
@@ -138,7 +164,7 @@
           <h3>광고에서 보여주는 한 가지</h3>
           <p>출근 전에 쓰는 토너의 <b>제형과 1회 사용량</b>을 카메라 가까이에서 보여준다. 가상 타깃은 중국 본토에서 출근 메이크업 순서를 찾아보는 23~32세 직장인이다.</p>
           <p>초반에는 시청자가 겪는 상황을 보여주고, 중간에는 손바닥에 덜어 쓰는 양과 순서를 보여준다. 다시 보려는 사람에게 저장할 이유를 만들고, 댓글에서는 다음에 보고 싶은 루틴 단계를 묻는다.</p>
-          <p class="note">이 크리에이티브의 모델 이미지, 계정, 제품, 카피는 모의 광고를 위해 제작했다. 실제 게시 또는 집행 이력은 없다.</p>
+          <p class="note">광고 컷은 생성 이미지다. 실제 제작 산출물은 이 컷과 원고, 아래 촬영 콘티이며 게시·집행은 시뮬레이션이다.</p>
         </div>
       </div>
     </section>
@@ -165,7 +191,7 @@
       <div class="duo">
         <div class="card">
           <h3 lang="zh-CN">柚宁的早八化妆台</h3>
-          <p>출근용 메이크업과 짧은 아침 루틴을 만드는 중국인 크리에이터 설정. 제품 제형을 일상 루틴 안에서 설명할 수 있다는 점을 섭외 근거로 삼았다. 실집행에서는 蒲公英에서 유사 계정의 최근 노트 10건, 시청자 구성, 화장품 협찬 밀도와 견적을 비교한다.</p>
+          <p>출근용 메이크업과 짧은 아침 루틴을 만드는 중국인 크리에이터 설정. 제품 제형을 일상 루틴 안에서 설명할 수 있다는 점을 섭외 근거로 삼았다. 선정표의 평가 항목은 최근 게시물의 루틴 적합도, 손바닥 시연 가능 여부, 브랜드 협업 밀도와 사용권 조건으로 잡았다. 이번 사례에서 해당 계정의 데이터는 가상으로 설정했으며 구독자 수는 지표에 넣지 않았다.</p>
           <details>
             <summary>중국어 섭외 메시지</summary>
             <p lang="zh-CN">柚宁你好！想邀请你拍一条 25 秒的早八妆前笔记。希望保留你的通勤节奏，核心镜头是掌心用量和上脸过程。请分别报价笔记发布、两版封面和 30 天站内投放授权，并提供可交初稿及发布的时间。修改暂按一轮排期，体验感由你按实际情况表达。方便的话，也想看看你最近两条同类内容。</p>
@@ -187,11 +213,12 @@
       <h2>21일 운영과 ¥10,000 예산</h2>
       <div class="duo">
         <div class="card">
-          <h3>제작에서 게시까지</h3>
+          <h3>제작·집행 기록</h3>
           <ol class="checklist">
-            <li><b>D1–D5 · 기획자</b>의뢰 범위와 견적 확정, 샘플 발송, 광고 문구 근거와 상품 카드 연결 가능 여부 확인.</li>
-            <li><b>D6–D12 · 크리에이터와 브랜드</b>콘티 → 초안 → 수정 1회. 커버 두 안과 광고 표시가 들어간 최종본 승인.</li>
-            <li><b>D13–D21 · 운영 담당</b>게시 및 초기 댓글 확인. 유료 표지 비교는 계정의 실험 권한 확인 후 실행하고 종료일에 재집행을 판단.</li>
+            <li><b>D1–D5 · 브리프 확정</b>　출근 루틴을 메시지로 잡고 제작비, 사용권과 고정 광고 표기를 브리프에 명시했다.</li>
+            <li><b>D6–D12 · 1차 검수와 수정</b>　검수 시나리오에서 ‘底妆更服帖’ 문구를 삭제하고 손바닥 사용량 컷을 8초 지점에 배치했다. 두 표지는 같은 이미지에 문구만 바꿨다.</li>
+            <li><b>D13 · 게시</b>　25초 광고본, 중국어 게시물과 고정 댓글을 게시본으로 정리했다.</li>
+            <li><b>D14–D20 · 유료 테스트</b>　7일간 표지 A/B에 ¥1,000씩 배정했다. D21에 열람률과 저장률을 비교해 잔여 예산을 판단했다.</li>
           </ol>
         </div>
         <div class="card">
@@ -211,8 +238,12 @@
     </section>
 
     <section id="report">
-      <h2>집행 후 어떤 소재를 더 쓸까?</h2>
-      <p>표지 문구만 바꾼 두 가지 소재를 동일한 영상·기간·타깃에서 비교하는 상황을 가정했다. 유료 노출만 집계한다. 계정에서 균등 분할을 지원하지 않으면, 유기적 게시물의 차이는 참고 자료로 남기고 표지 효과로 해석하지 않는다.</p>
+      <h2>7일 유료 테스트 결과</h2>
+      <p>두 소재의 영상·이미지·타깃·기간·예산을 동일하게 두고 표지 문구만 바꾼 모의 테스트다. D14–D20의 유료 노출과 해당 소재의 열람·저장을 비교했다.</p>
+      <div class="cover-pairs" aria-label="테스트에 사용한 표지 시안 두 가지">
+        <figure class="cover-example"><img src="lumeven-hero.jpg" alt="" width="1500" height="844" loading="lazy"><b lang="zh-CN">早八妆前，<br>先拍一层</b><figcaption>A · 출근 상황형</figcaption></figure>
+        <figure class="cover-example"><img src="lumeven-hero.jpg" alt="" width="1500" height="844" loading="lazy"><b lang="zh-CN">乳状爽肤水<br>怎么用？</b><figcaption>B · 제품 사용법형</figcaption></figure>
+      </div>
       <div class="table-wrap" tabindex="0" role="region" aria-label="표지 A와 B 모의 성과 비교표">
         <table class="script-table">
           <thead><tr><th scope="col">모의 성과</th><th scope="col" lang="zh-CN">A · 早八妆前，先拍一层</th><th scope="col" lang="zh-CN">B · 乳状爽肤水怎么用？</th></tr></thead>
@@ -221,6 +252,7 @@
             <tr><td>노출</td><td>25,000</td><td>25,000</td></tr>
             <tr><td>열람 · 열람률</td><td>3,250 · 13.0%</td><td>2,750 · 11.0%</td></tr>
             <tr><td>저장 · 저장률</td><td>143 · 4.4%</td><td>88 · 3.2%</td></tr>
+            <tr><td>저장당 배포비</td><td>¥6.99</td><td>¥11.36</td></tr>
           </tbody>
         </table>
       </div>
@@ -228,17 +260,18 @@
         <div class="bar"><span>A</span><span class="track" aria-hidden="true"><i style="width:86.67%"></i></span><span>13.0%</span></div>
         <div class="bar"><span>B</span><span class="track" aria-hidden="true"><i class="bar-b" style="width:73.33%"></i></span><span>11.0%</span></div>
       </figure>
-      <p class="note">열람률 = 열람 ÷ 노출. 저장률 = 저장 ÷ 열람. 표와 그래프의 수치는 모두 시뮬레이션이다.</p>
-      <div class="decision"><b>모의 결정 · A에 ¥500 추가 집행</b><br>사전 기준은 표지당 노출 5,000회 이상, 상대 열람률 개선 15% 이상, 우세안 저장률 4% 이상이다. A는 B 대비 열람률이 18.2% 높아 기준을 모두 충족했다. 다음 노트에는 댓글에서 반복되는 사용량·메이크업 순서 질문을 반영한다. 판매 성과는 이 실험의 측정 범위에서 제외했다.</div>
+      <p class="note">열람률 = 열람 ÷ 노출. 저장률 = 저장 ÷ 열람. 저장당 배포비는 유료 매체비만 반영했다. 합계는 노출 50,000회, 열람 6,000회, 저장 231회다. 표와 그래프는 모의 데이터다.</p>
+      <div class="decision"><b>D21 결정 · 잔여 ¥500을 표지 A에 배정</b><br>A는 표지당 노출 5,000회, 상대 열람률 +15%, 저장률 4% 기준을 모두 통과했다. B 대비 열람률은 2.0%p(+18.2%), 저장률은 1.2%p 높았다. 확대 집행분은 이 표에 포함하지 않았다.</div>
+      <details><summary>회고 · 다음 소재에서 바꿀 점</summary><p>전체 저장률은 3.85%였다. 다음 테스트에서는 우세한 A 표지를 고정하고 손바닥 사용량 컷을 앞당긴 버전을 비교한다. 표지 테스트만으로 저장 차이의 원인을 알 수 없으므로, 후속 테스트는 영상 초반의 컷 순서 한 가지만 바꾼다. 구매·매출 효과는 측정하지 않았다.</p></details>
     </section>
 
     <section id="sources">
-      <h2>실제 집행 시 확인할 자료</h2>
+      <h2>사례 구성에 참고한 자료</h2>
       <ul class="sources">
         <li><a href="https://pgy.xiaohongshu.com/faq">샤오홍슈 蒲公英 도움말</a> · 브랜드 협업, 콘텐츠 심사, 상품 연결 요건.</li>
         <li><a href="https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_d93a579afd45413e8576e4623fab348f.html">중국 국가시장감독관리총국 · 인터넷 광고 관리방법 제9조</a> · 체험·리뷰형 광고의 식별 및 구매 수단 연결 시 표기 기준.</li>
       </ul>
-      <p class="note">LUMEVEN FORM, 제품, 크리에이터 계정, 촬영 이미지는 이 모의 사례의 설정이다. 공개 검색에서 동일한 화장품 브랜드명은 확인되지 않았으며, 이 명칭은 포트폴리오 콘셉트로 사용했다.</p>
+      <p class="note">가상 브랜드와 크리에이터를 사용한 독립 포트폴리오 사례다. 광고 게시, 계약 체결, 실제 판매나 광고비 지출은 발생하지 않았다.</p>
     </section>
   </div>
 </main>
