@@ -504,6 +504,8 @@
         .feature-project {background:#e5eee6;height:auto;}
         .feature-project .card-body {display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:1.75rem;align-items:center;}
         .feature-visual {display:grid;place-items:center;min-height:150px;padding:1.25rem;border-radius:12px;background:linear-gradient(135deg,#ecf3e6,#b2cbbd);color:#213d35;font-size:clamp(1.3rem,2.5vw,2.1rem);font-weight:700;line-height:1.35;}
+        .feature-visual:has(img) {display:block;padding:0;overflow:hidden;background:#e7e8ef;}
+        .feature-visual img {display:block;width:100%;height:auto;}
         .work-type {margin-bottom:.55rem;color:#4a615b;font-size:.82rem;font-weight:700;}
         .work-card .card-body {padding:1.35rem;}
         .work-card .card-title {font-size:1.2rem;margin-bottom:.6rem;}
@@ -861,13 +863,13 @@
             <article class="card project-card feature-project mb-4">
                 <div class="card-body">
                     <div class="feature-copy">
-                        <p class="work-type">개인 모의 기획 · 가상 K-뷰티 브랜드</p>
-                        <h3 class="card-title">한 겹, 두 겹. 중국 샤오홍슈 론칭 캠페인</h3>
-                        <p class="card-text">가상의 밀크 토너를 주제로 시장·경쟁 콘텐츠 조사, 크리에이터 후보 비교, 중국어 협업 제안, 30초 콘티와 4주 운영안을 설계했습니다.</p>
+                        <p class="work-type">샤오홍슈 광고 · 가상 크리에이터 협업</p>
+                        <h3 class="card-title">LUMEVEN FORM · 출근 전 밀크 토너 광고</h3>
+                        <p class="card-text">가상 중국인 크리에이터의 출근 루틴에 밀크 토너를 담았습니다. 광고 이미지, 중국어 게시물, 25초 영상 콘티와 집행 후 소재 선택까지 한 사례로 구성했습니다.</p>
                         <a href="campaign.html" class="btn btn-dark">캠페인 기획안 보기 <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
                     </div>
-                    <div class="feature-visual" aria-hidden="true">
-                        <span lang="zh-CN">妆前乳状水<br>一层还是两层？</span>
+                    <div class="feature-visual">
+                        <img src="lumeven-hero.jpg" alt="LUMEVEN FORM 밀크 토너 광고 시안" loading="lazy" width="1500" height="844">
                     </div>
                 </div>
             </article>
