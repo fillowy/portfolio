@@ -56,7 +56,8 @@
     .tail { padding-block:12px 26px; font-size:.86rem; }
     :lang(zh-Hant) { word-break:normal; font-family:"PingFang TC","Microsoft JhengHei",system-ui,sans-serif; }
     @media(max-width:640px) { .cards,.hero-inner { grid-template-columns:1fr; } .top { font-size:.8rem; } }
-  </style>
+  .posters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.posters figure{margin:0}.posters img{width:100%;height:auto;display:block;border-radius:6px}.posters figcaption{font-size:.88rem;margin-top:.5rem;font-weight:600}@media(max-width:800px){.posters{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:430px){.posters{grid-template-columns:1fr}}
+</style>
 </head>
 <body id="top">
   <header class="wrap top"><a href="./">← 포트폴리오 홈</a><span>개인 기획 시안 / 번체 중국어 Instagram</span></header>
@@ -69,29 +70,20 @@
       <nav class="nav" aria-label="프로젝트 목차"><a href="#creative">카드뉴스 시안</a><a href="#strategy">기획 의도</a><a href="#ops">응대와 반응 기록</a></nav>
       <section id="creative">
         <h2>인스타그램 카드뉴스 4장</h2>
-        <div class="cards" lang="zh-Hant">
-          <article class="slide"><i>1 / 4　首爾行程</i><strong>來首爾想做飛梭？</strong><p>有拍照、見朋友或回程安排？把日期記下來，諮詢時一併告訴醫師。</p></article>
-          <article class="slide photo-slide">
-            <figure class="photo-window skin"><img src="clinic-consult-scenes.jpg" alt="호텔 거울을 보며 볼 피부결을 살펴보는 인물 연출 사진" width="1500" height="938" loading="lazy"></figure>
-            <div class="slide-copy"><i>2 / 4　先說你的困擾</i><strong>你最在意的是什麼？</strong><p>痘疤凹陷、痘印，還是現在仍在長痘？先把困擾說清楚，再請醫師評估適合的處理方式。</p></div>
-          </article>
-          <article class="slide photo-slide">
-            <figure class="photo-window trip"><img src="clinic-consult-scenes.jpg" alt="교통 지도 옆에서 서울 여행 일정을 수첩에 정리하는 손의 연출 사진" width="1500" height="938" loading="lazy"></figure>
-            <div class="slide-copy"><i>3 / 4　帶著日期問</i><strong>隔天要拍照，行程怎麼排？</strong><p>可先了解可能的紅腫、脫屑或色素變化，以及自己可能需要的恢復時間。也別忘了問怎麼照護。</p></div>
-          </article>
-          <article class="slide"><i>4 / 4　收藏這三題</i><strong>看診時，問這三句</strong><p>我的狀況適合飛梭嗎？<br>依我的行程，需要留多少恢復時間？<br>回家後如何照護，什麼情況要聯絡診所？</p></article>
-        </div>
-        <p class="note photo-note">사진은 상담 전 고민을 연출한 생성 이미지입니다.</p>
-        <div class="caption">
-          <div id="caption-copy" lang="zh-Hant"><h3>貼文原稿</h3><p>在排首爾行程，也想諮詢痘疤？先把預計拍照、活動和回程日期記下來。諮詢時可一起確認適合的療程、可能的反應，以及返家後要怎麼照護。</p><p>先收藏最後一張，把三個問題帶去諮詢。<br>#飛梭雷射諮詢 #痘疤諮詢 #首爾行程</p></div>
+        <div class="posters"><figure><a href="clinic-card-1.jpg"><img width="560" height="700" src="clinic-card-1.jpg" alt="서울에서 프락셀 상담을 고민한다면 — 首爾想做飛梭？先看這三件事"></a><figcaption>서울에서 프락셀 상담을 고민한다면</figcaption></figure>
+<figure><a href="clinic-card-2.jpg"><img width="560" height="700" src="clinic-card-2.jpg" alt="흉터와 자국 중 무엇이 고민인지 — 最在意的是痘疤還是痘印？"></a><figcaption>흉터와 자국 중 무엇이 고민인지</figcaption></figure>
+<figure><a href="clinic-card-3.jpg"><img width="560" height="700" src="clinic-card-3.jpg" alt="다음 날 촬영이 있다면 — 隔天要拍照，行程怎麼排？"></a><figcaption>다음 날 촬영이 있다면</figcaption></figure>
+<figure><a href="clinic-card-4.jpg"><img width="560" height="700" src="clinic-card-4.jpg" alt="진료실에서 물어볼 세 가지 — 看診前，收藏這三題"></a><figcaption>진료실에서 물어볼 세 가지</figcaption></figure></div><p class="note">개인 기획으로 제작한 연출 이미지입니다. 각 장을 누르면 크게 볼 수 있습니다.</p>
+<div class="caption">
+          <div id="caption-copy" lang="zh-Hant"><h3>貼文原稿</h3><p>在排首爾行程，也想諮詢痘疤？先把預計拍照、活動和回程日期記下來。諮詢時可一起確認適合的療程、可能的反應，以及返家後要怎麼照護。</p><p>看診前，可以先把這三題存起來：<br>① 我的狀況適合飛梭嗎？<br>② 依我的行程，需要留多少恢復時間？<br>③ 回家後如何照護，什麼情況要聯絡診所？<br>#飛梭雷射諮詢 #痘疤諮詢 #首爾行程</p></div>
           <div class="copyline"><button type="button" id="copy-caption">번체 원고 복사</button><span id="copy-status" aria-live="polite"></span></div>
         </div>
       </section>
 
       <section id="strategy">
         <h2>시술명보다 여행 일정을 먼저 꺼낸 이유</h2>
-        <p>대만·홍콩에서 서울 방문을 준비하는 고객을 대상으로 잡았습니다. 이미 프락셀을 들어본 사람에게는 시술명 설명을 반복하기보다, <b>여행 중에 상담한다면 의사에게 어떤 정보를 말하고 무엇을 확인할지</b>가 도움이 된다고 판단했습니다. 표지는 일정과 연결하고, 마지막 장은 상담 때 다시 열어볼 수 있도록 세 질문으로 묶었습니다.</p>
-        <p class="note">나나피부과 공식 사이트의 프락셀 소개를 주제 참고로 사용한 독립 포트폴리오입니다. 제공된 Instagram 계정은 열람 제한으로 개별 게시물을 확인하지 못했습니다. 카드 문구와 디자인은 이 프로젝트에서 새로 구성했습니다.</p>
+        <p>대만·홍콩에서 서울 방문을 준비하는 고객을 대상으로 잡았습니다. 이미 프락셀을 들어본 사람에게는 시술명 설명을 반복하기보다, <b>여행 중에 상담한다면 의사에게 어떤 정보를 말하고 무엇을 확인할지</b>가 도움이 된다고 판단했습니다. 표지는 일정과 연결하고, 마지막 장과 게시물 본문을 연결해 상담 때 세 질문을 다시 꺼내 볼 수 있게 했습니다.</p>
+        <p class="note">제공된 인스타그램 썸네일에서 인물 중심의 구도와 짧은 번체 제목을 참고했습니다. 피부 고민에는 거울을, 여행 일정에는 달력을 배치해 장면만 봐도 질문을 짐작할 수 있게 했습니다.</p>
       </section>
 
       <section id="ops">
