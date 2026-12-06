@@ -35,6 +35,13 @@
     .cards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
     .slide { background:#fff; border:1px solid var(--line); border-radius:7px; padding:clamp(14px,2.8vw,24px); display:grid; align-content:start; min-height:165px; }
     .slide:first-child { background:var(--mint); }
+    .photo-slide { padding:0; overflow:hidden; }
+    .slide-copy { display:grid; align-content:start; padding:clamp(14px,2.8vw,24px); }
+    .photo-window { position:relative; width:100%; aspect-ratio:5 / 4; overflow:hidden; background:#dbe4d9; }
+    .photo-window img { position:absolute; top:0; width:200%; height:100%; max-width:none; object-fit:cover; }
+    .photo-window.skin img { left:0; object-position:center 43%; }
+    .photo-window.trip img { right:0; object-position:center 59%; }
+    .photo-note { margin-top:10px; }
     .slide strong { font-size:clamp(1.18rem,2.8vw,1.58rem); line-height:1.25; margin:8px 0; }
     .slide i { font-style:normal; font-size:.76rem; font-weight:740; color:#425d50; }
     .caption { margin-top:15px; background:var(--mint); border-radius:6px; padding:clamp(13px,2.8vw,22px); }
@@ -64,10 +71,17 @@
         <h2>인스타그램 카드뉴스 4장</h2>
         <div class="cards" lang="zh-Hant">
           <article class="slide"><i>1 / 4　首爾行程</i><strong>來首爾想做飛梭？</strong><p>有拍照、見朋友或回程安排？把日期記下來，諮詢時一併告訴醫師。</p></article>
-          <article class="slide"><i>2 / 4　先說你的困擾</i><strong>你最在意的是什麼？</strong><p>痘疤凹陷、痘印，還是現在仍在長痘？先把困擾說清楚，再請醫師評估適合的處理方式。</p></article>
-          <article class="slide"><i>3 / 4　帶著日期問</i><strong>隔天要拍照，行程怎麼排？</strong><p>可先了解可能的紅腫、脫屑或色素變化，以及自己可能需要的恢復時間。也別忘了問怎麼照護。</p></article>
+          <article class="slide photo-slide">
+            <figure class="photo-window skin"><img src="clinic-consult-scenes.jpg" alt="호텔 거울을 보며 볼 피부결을 살펴보는 인물 연출 사진" width="1500" height="938" loading="lazy"></figure>
+            <div class="slide-copy"><i>2 / 4　先說你的困擾</i><strong>你最在意的是什麼？</strong><p>痘疤凹陷、痘印，還是現在仍在長痘？先把困擾說清楚，再請醫師評估適合的處理方式。</p></div>
+          </article>
+          <article class="slide photo-slide">
+            <figure class="photo-window trip"><img src="clinic-consult-scenes.jpg" alt="교통 지도 옆에서 서울 여행 일정을 수첩에 정리하는 손의 연출 사진" width="1500" height="938" loading="lazy"></figure>
+            <div class="slide-copy"><i>3 / 4　帶著日期問</i><strong>隔天要拍照，行程怎麼排？</strong><p>可先了解可能的紅腫、脫屑或色素變化，以及自己可能需要的恢復時間。也別忘了問怎麼照護。</p></div>
+          </article>
           <article class="slide"><i>4 / 4　收藏這三題</i><strong>看診時，問這三句</strong><p>我的狀況適合飛梭嗎？<br>依我的行程，需要留多少恢復時間？<br>回家後如何照護，什麼情況要聯絡診所？</p></article>
         </div>
+        <p class="note photo-note">사진은 상담 전 고민을 연출한 생성 이미지입니다.</p>
         <div class="caption">
           <div id="caption-copy" lang="zh-Hant"><h3>貼文原稿</h3><p>在排首爾行程，也想諮詢痘疤？先把預計拍照、活動和回程日期記下來。諮詢時可一起確認適合的療程、可能的反應，以及返家後要怎麼照護。</p><p>先收藏最後一張，把三個問題帶去諮詢。<br>#飛梭雷射諮詢 #痘疤諮詢 #首爾行程</p></div>
           <div class="copyline"><button type="button" id="copy-caption">번체 원고 복사</button><span id="copy-status" aria-live="polite"></span></div>
