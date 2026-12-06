@@ -530,6 +530,30 @@
         @media (max-width: 767px) {
             .feature-project .card-body {grid-template-columns:1fr;padding:1.35rem;gap:1rem;}
         }
+
+        #projects { scroll-margin-top:70px; }
+        .channel-case { background:#fff; border:1px solid #d8e5ec; }
+        .channel-case .card-body { grid-template-columns:minmax(0,1fr) minmax(220px,.66fr); }
+        .channel-sample { padding:.85rem 1rem; background:#f0f5f8; border-radius:8px; }
+        .channel-sample h4 { font-size:.95rem; font-weight:700; color:#25374a; }
+        .channel-sample h4 span { margin-left:.35rem; }
+        .channel-sample p { margin:0; font-size:.92rem; line-height:1.65; }
+        .channel-stats { display:flex; flex-wrap:wrap; gap:.5rem 2rem; margin:1.1rem 0 .25rem; }
+        .channel-stats dt { font-size:.84rem; }
+        .channel-stats dd { margin:0; color:#173955; font-size:1.6rem; font-weight:700; }
+        .channel-note, .channel-shot figcaption { font-size:.8rem; color:#516372; }
+        .channel-note { margin:0; }
+        .channel-shot { margin:0; padding:1rem; background:#eef3f6; border-radius:12px; text-align:center; }
+        .channel-shot a { display:inline-block; }
+        .channel-shot img { display:block; width:190px; max-width:100%; height:auto; border-radius:10px; }
+        .channel-shot figcaption { margin-top:.45rem; }
+        .project-experience { padding:1rem 1.25rem; border-left:3px solid #5f829e; background:#edf3f8; border-radius:6px; }
+        .project-experience h3 { color:#25374a; font-size:1rem; font-weight:700; }
+        .project-experience h3 span { margin-left:.5rem; font-size:.83rem; font-weight:500; }
+        .project-experience ul { margin:0; padding-left:1.05rem; font-size:.92rem; line-height:1.7; }
+        .project-experience li strong { margin-right:.4rem; }
+        .project-subtitle { font-size:1.25rem; color:#273745; font-weight:700; margin:2rem 0 1rem; }
+        @media (max-width:767px) { .channel-case .card-body { grid-template-columns:1fr; } }
     </style>
 </head>
 <body>
@@ -549,6 +573,9 @@
                         <a class="nav-link" href="#about">소개</a>
                     </li>
                     <li class="nav-item">
+                        <a class="nav-link" href="#projects">프로젝트</a>
+                    </li>
+                    <li class="nav-item">
                         <a class="nav-link" href="#education">학력</a>
                     </li>
                     <li class="nav-item">
@@ -556,9 +583,6 @@
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#awards">자격/수상</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#projects">프로젝트</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#contact">연락처</a>
@@ -653,6 +677,109 @@
                             <span class="skill-badge">Microsoft Excel</span>
                         </div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" aria-labelledby="projects-title">
+        <div class="container">
+            <h2 class="section-title" id="projects-title">주요 프로젝트</h2>
+            <article class="card project-card feature-project channel-case mb-4" aria-labelledby="channel-title">
+                <div class="card-body">
+                    <div class="feature-copy">
+                        <p class="work-type">개인 채널 운영 · 2025년 시작</p>
+                        <h3 class="card-title" id="channel-title">드라마로 배우는 생활 한국어 | 샤오홍슈</h3>
+                        <p class="card-text">중국어권 학습자가 교재 밖의 한국어 표현을 들어볼 수 있도록, 드라마 대사에서 소재를 골라 중국어 설명을 붙이고 학습 영상으로 제작해 개인 계정에 게시했습니다.</p>
+                        <div class="channel-sample">
+                            <h4>대표 게시물 <span>‘오늘부터 1일’</span></h4>
+                            <p>글자만 보면 날짜처럼 읽히는 표현입니다. 연애를 시작하는 장면과 함께 들으면 어떤 상황에서 쓰는 말인지 이해할 수 있어, 장면과 표현을 한 게시물에 묶었습니다.</p>
+                        </div>
+                        <dl class="channel-stats" aria-label="계정 운영 화면에 표시된 누적 수치">
+                            <div><dt>팔로워</dt><dd>218명</dd></div>
+                            <div><dt>좋아요·저장 합계</dt><dd>609</dd></div>
+                        </dl>
+                        <p class="channel-note">운영 화면 캡처에 표시된 계정 누적 수치</p>
+                    </div>
+                    <figure class="channel-shot">
+                        <a href="계정 사진.png" aria-label="샤오홍슈 계정과 게시물 화면 크게 보기">
+                            <img src="계정 사진.png" alt="한국어 학습 채널 프로필과 ‘해 먹다’, ‘오늘부터 1일’ 게시물 화면" width="1206" height="2246" loading="lazy">
+                        </a>
+                        <figcaption>샤오홍슈 운영 화면 · 눌러서 확대</figcaption>
+                    </figure>
+                </div>
+            </article>
+            <section class="project-experience" aria-labelledby="related-work-title">
+                <h3 id="related-work-title">실무에서 맡은 일 <span>지투지 국제사업실 중국팀</span></h3>
+                <ul>
+                    <li><strong>콘텐츠 제작</strong> 중화권 고객 대상 뷰티 이벤트 기획, 포스터 제작과 영상 촬영·편집</li>
+                    <li><strong>채널과 현장 운영</strong> 샤오홍슈·인스타그램 등 SNS 운영, 중국어 문의 응대와 내원 일정 조율</li>
+                </ul>
+            </section>
+            <h3 class="project-subtitle">2026년 개인 기획</h3>
+            <article class="card project-card feature-project mb-4">
+                <div class="card-body">
+                    <div class="feature-copy">
+                        <p class="work-type">가상 협업 · 대만·홍콩 Instagram</p>
+                        <h3 class="card-title">피부과 리프팅 KOL 섭외와 방문 운영</h3>
+                        <p class="card-text">회신을 받은 뒤 누구와 협의를 이어갈지 판단하는 데서 시작했습니다. 번체 첫 연락문, 후보 3명의 모의 연락 기록, 내원 일정과 게시 전 검수표를 만들었습니다.</p>
+                        <a href="campaign.html" class="btn btn-dark">섭외 기록과 운영안 보기 <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+                    </div>
+                    <div class="feature-visual" style="position:relative;overflow:hidden">
+                        <img src="clinic-consult-scenes.jpg" style="position:absolute;right:0;width:200%;max-width:none" alt="서울 방문 일정을 수첩에 정리하는 손" loading="lazy" width="1500" height="938">
+                    </div>
+                </div>
+            </article>
+            <article class="card project-card feature-project mb-4">
+                <div class="card-body">
+                    <div class="feature-copy">
+                        <p class="work-type">콘텐츠 시안 · 번체 중국어 Instagram</p>
+                        <h3 class="card-title">서울 여행 중 프락셀 상담 준비</h3>
+                        <p class="card-text">시술 소개를 ‘다음 날 촬영이 있다면 어떻게 일정을 잡을까?’라는 질문으로 풀었습니다. 여행객이 상담 때 다시 꺼내 볼 수 있도록 카드뉴스 4장, 번체 캡션, 문의 답변을 만들었습니다.</p>
+                        <a href="clinic-instagram.html" class="btn btn-dark">피부과 카드뉴스 보기 <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+                    </div>
+                    <div class="feature-visual">
+                        <img src="clinic-card-1.jpg" alt="서울 거리에서 촬영한 번체 카드뉴스 표지" style="object-position:center 32%" loading="lazy" width="560" height="700">
+                    </div>
+                </div>
+            </article>
+            <h3 class="project-subtitle">디자인과 한중 현지화 작업</h3>
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <article class="card project-card work-card">
+                        <div class="card-body">
+                            <p class="work-type">개인 디자인 작업 · Photoshop</p>
+                            <h3 class="card-title">피부과 홍보 포스터</h3>
+                            <p class="card-text">중국어 사용자를 위한 피부과 홍보 포스터 3종의 문안과 레이아웃을 구성했습니다.</p>
+                            <details class="work-details">
+                                <summary>포스터 3종 보기</summary>
+                                <img src="스마일 피부과 포스터.png" loading="lazy" alt="피부과 홍보 포스터">
+                                <img src="微笑焕颜项目介绍.png" loading="lazy" alt="피부과 프로그램 소개 포스터">
+                                <img src="微笑皮肤科.png" loading="lazy" alt="피부과 브랜드 소개 포스터">
+                            </details>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6">
+                    <article class="card project-card work-card">
+                        <div class="card-body">
+                            <p class="work-type">실무 프로젝트 · 한중 현지화</p>
+                            <h3 class="card-title">기업 통역과 콘텐츠 번역</h3>
+                            <p class="card-text">DN솔루션즈 중국법인의 대리상대회 수행 통역과 보고서 번역, 왕이유다오의 한국 웹툰 중국어 번역을 진행했습니다.</p>
+                            <details class="work-details">
+                                <summary>작업 이력과 현장 사진 보기</summary>
+                                <ul class="mt-2 ps-3 small">
+                                    <li>2025년 DN솔루션즈 중국법인 대리상대회 법인장 수행 통역</li>
+                                    <li>2024~2025년 DN솔루션즈 중국법인 실무 보고서 번역</li>
+                                    <li>2022~2024년 K팝 콘텐츠 자막 번역</li>
+                                    <li>2022~2023년 한국 웹툰 및 정치·시사 번역</li>
+                                    <li>2022년 한국 연예 뉴스 기사 번역</li>
+                                </ul>
+                                <img src="통역.jpg" loading="lazy" alt="기업 통역 현장 사진">
+                            </details>
+                        </div>
+                    </article>
                 </div>
             </div>
         </div>
@@ -877,90 +1004,6 @@
                             </div>
                         </div>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" aria-labelledby="projects-title">
-        <div class="container">
-            <h2 class="section-title" id="projects-title">주요 프로젝트</h2>
-            <article class="card project-card feature-project mb-4">
-                <div class="card-body">
-                    <div class="feature-copy">
-                        <p class="work-type">대만·홍콩 크리에이터 협업 · 개인 모의 기획</p>
-                        <h3 class="card-title">피부과 리프팅 KOL 섭외와 방문 운영</h3>
-                        <p class="card-text">대만·홍콩 크리에이터 세 명에게 어떤 조건을 제안할지 정리했습니다. 후보별 연락 기록에서 답변에 따른 후속 조치를 보고, 방문 당일 통역과 게시물 검수까지 따라갈 수 있습니다.</p>
-                        <a href="campaign.html" class="btn btn-dark">섭외 기록과 운영안 보기 <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
-                    </div>
-                    <div class="feature-visual" style="position:relative;overflow:hidden">
-                        <img src="clinic-consult-scenes.jpg" style="position:absolute;right:0;width:200%;max-width:none" alt="서울 방문 일정을 수첩에 정리하는 손" loading="lazy" width="1500" height="938">
-                    </div>
-                </div>
-            </article>
-            <article class="card project-card feature-project mb-4">
-                <div class="card-body">
-                    <div class="feature-copy">
-                        <p class="work-type">피부과 Instagram · 번체 중국어 콘텐츠</p>
-                        <h3 class="card-title">서울 여행 중 프락셀 상담 준비</h3>
-                        <p class="card-text">대만·홍콩 고객이 여행 일정과 회복에 관해 상담 전에 확인할 내용을 4장 카드뉴스로 구성했습니다. 번체 게시물 원고와 문의 응대 예시를 담았습니다.</p>
-                        <a href="clinic-instagram.html" class="btn btn-dark">피부과 카드뉴스 보기 <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
-                    </div>
-                    <div class="feature-visual">
-                        <img src="clinic-card-1.jpg" alt="서울 거리에서 촬영한 번체 카드뉴스 표지" style="object-position:center 32%" loading="lazy" width="560" height="700">
-                    </div>
-                </div>
-            </article>
-            <div class="row g-3 g-lg-4">
-                <div class="col-md-6 col-lg-4">
-                    <article class="card project-card work-card">
-                        <div class="card-body">
-                            <p class="work-type">개인 채널 운영 · 2025.07 시작</p>
-                            <h3 class="card-title">샤오홍슈 한국어 콘텐츠</h3>
-                            <p class="card-text">한국 드라마 대사에서 일상 표현을 고르고, 중국어 설명을 붙여 학습 영상으로 기획·제작했습니다.</p>
-                            <details class="work-details">
-                                <summary>운영 화면 보기</summary>
-                                <img src="계정 사진.png" loading="lazy" alt="샤오홍슈 한국어 교육 채널 운영 화면">
-                                <p class="project-note">2025년 10월 28일 기준 화면</p>
-                            </details>
-                        </div>
-                    </article>
-                </div>
-                <div class="col-md-6 col-lg-4">
-                    <article class="card project-card work-card">
-                        <div class="card-body">
-                            <p class="work-type">개인 디자인 작업 · Photoshop</p>
-                            <h3 class="card-title">피부과 홍보 포스터</h3>
-                            <p class="card-text">중국어 사용자를 위한 피부과 홍보 포스터 3종의 문안과 레이아웃을 구성했습니다.</p>
-                            <details class="work-details">
-                                <summary>포스터 3종 보기</summary>
-                                <img src="스마일 피부과 포스터.png" loading="lazy" alt="피부과 홍보 포스터">
-                                <img src="微笑焕颜项目介绍.png" loading="lazy" alt="피부과 프로그램 소개 포스터">
-                                <img src="微笑皮肤科.png" loading="lazy" alt="피부과 브랜드 소개 포스터">
-                            </details>
-                        </div>
-                    </article>
-                </div>
-                <div class="col-md-6 col-lg-4">
-                    <article class="card project-card work-card">
-                        <div class="card-body">
-                            <p class="work-type">실무 프로젝트 · 한중 현지화</p>
-                            <h3 class="card-title">기업 통역과 콘텐츠 번역</h3>
-                            <p class="card-text">DN솔루션즈 중국법인의 대리상대회 수행 통역과 보고서 번역, 왕이유다오의 한국 웹툰 중국어 번역을 진행했습니다.</p>
-                            <details class="work-details">
-                                <summary>작업 이력과 현장 사진 보기</summary>
-                                <ul class="mt-2 ps-3 small">
-                                    <li>2025년 DN솔루션즈 중국법인 대리상대회 법인장 수행 통역</li>
-                                    <li>2024~2025년 DN솔루션즈 중국법인 실무 보고서 번역</li>
-                                    <li>2022~2024년 K팝 콘텐츠 자막 번역</li>
-                                    <li>2022~2023년 한국 웹툰 및 정치·시사 번역</li>
-                                    <li>2022년 한국 연예 뉴스 기사 번역</li>
-                                </ul>
-                                <img src="통역.jpg" loading="lazy" alt="기업 통역 현장 사진">
-                            </details>
-                        </div>
-                    </article>
                 </div>
             </div>
         </div>
