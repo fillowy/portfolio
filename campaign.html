@@ -3,309 +3,147 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#242b46">
-  <meta name="description" content="LUMEVEN FORM과 가상 중국 크리에이터의 샤오홍슈 화장품 광고 협업 사례. 광고 시안, 중국어 원고, 제작 브리프와 성과 시뮬레이션.">
-  <title>LUMEVEN FORM · 早八妆前，先拍一层</title>
+  <meta name="description" content="가상 화장품 브랜드 LUMEVEN FORM의 밀크 토너 샤오홍슈 자사 계정 운영 기획">
+  <title>LUMEVEN FORM | 샤오홍슈 브랜드 계정 운영 기획</title>
   <style>
-    :root {
-      color-scheme: light;
-      --canvas: #f7f3ed;
-      --paper: #fffcf7;
-      --ink: #242b46;
-      --muted: #55596b;
-      --border: #d8d4d5;
-      --accent: #9e3348;
-      --ice: #e7e8ef;
-      --ruby: #f3e4e3;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-padding-top: 20px; }
-    body { margin: 0; background: var(--canvas); color: var(--ink); font: 16px/1.65 Inter, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif; overflow-wrap: anywhere; word-break: keep-all; }
-    a { color: inherit; text-underline-offset: .22em; }
-    a:hover { color: var(--accent); }
-    a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
-    .wrap { width: min(1180px, 100%); margin-inline: auto; padding-inline: clamp(16px, 5vw, 62px); }
-    .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-block: 14px; font-size: .83rem; }
-    .top a { text-decoration: none; font-weight: 650; }
-    .top span { color: var(--muted); text-align: right; }
-    .hero { position: relative; isolation: isolate; display: grid; align-items: end; min-height: clamp(470px, 59vw, 650px); overflow: hidden; background: linear-gradient(130deg,#302a40,#805363 55%,#b7a49e); color: #fff9ef; }
-    .hero img, .hero::after { position: absolute; inset: 0; width: 100%; height: 100%; }
-    .hero img { object-fit: cover; object-position: center 47%; z-index: -2; }
-    .hero::after { content: ""; background: linear-gradient(0deg, #1e2138 1%, #222338d9 23%, #29263845 56%, transparent 76%); z-index: -1; }
-    .hero-copy { padding-block: 30px 32px; }
-    .brand { display: inline-block; font-weight: 760; letter-spacing: .14em; font-size: .82rem; }
-    .disclosure { display: inline-block; border: 1px solid #ffededbf; padding: 1px 8px; margin-left: 10px; font-size: .76rem; border-radius: 2px; }
-    h1, h2, h3, p { margin: 0; }
-    h1 { font-size: clamp(2.2rem, 6.8vw, 5rem); line-height: 1.04; letter-spacing: -.045em; margin-block: 10px 14px; }
-    .hero p { font-size: clamp(.92rem, 2vw, 1.16rem); }
-    h2 { font-size: clamp(1.55rem, 4vw, 2.4rem); line-height: 1.24; letter-spacing: -.045em; }
-    h3 { font-size: 1.13rem; line-height: 1.4; }
-    p + p, h3 + p { margin-top: .55rem; }
-    .project-context { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin: 0; padding-block: 21px; border-bottom: 1px solid var(--border); }
-    .project-context dt { font-size: .78rem; color: var(--muted); font-weight: 700; }
-    .project-context dd { margin: 3px 0 0; font-weight: 650; }
-    .case-summary { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1px; margin-top: 14px; background: var(--border); border: 1px solid var(--border); border-radius: 7px; overflow: hidden; }
-    .case-summary div { background: var(--paper); padding: clamp(9px, 2vw, 19px); }
-    .case-summary strong, .case-summary span { display: block; }
-    .case-summary strong { font-size: clamp(1.06rem, 3vw, 1.8rem); line-height: 1.2; }
-    .case-summary span { margin-top: 4px; color: var(--muted); font-size: clamp(.72rem, 1.6vw, .85rem); }
-    .cover-pairs { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin: 16px 0; }
-    .cover-example { position: relative; isolation: isolate; display: grid; align-content: end; min-height: clamp(115px, 22vw, 224px); margin: 0; padding: clamp(10px, 2vw, 20px); border-radius: 6px; overflow: hidden; color: white; background: var(--ink); }
-    .cover-example img, .cover-example::after { position: absolute; inset: 0; width: 100%; height: 100%; }
-    .cover-example img { object-fit: cover; object-position: center 55%; z-index: -2; }
-    .cover-example::after { content: ""; background: linear-gradient(0deg,#23243a 1%,#23243a82 58%,transparent); z-index: -1; }
-    .cover-example b { font-size: clamp(.95rem, 2.3vw, 1.65rem); line-height: 1.2; }
-    .cover-example figcaption { margin-top: 4px; color: #fff7ef; font-size: .74rem; }
-    .case-part { padding-block: clamp(20px, 3vw, 36px) 0; }
-    .part-title { margin-bottom: 5px; padding-bottom: 12px; border-bottom: 2px solid var(--ink); }
-    .notes-part { margin-top: 12px; }
-    .part-section { padding-block: clamp(18px, 3vw, 27px); }
-    .subhead { margin-bottom: 12px; font-size: clamp(1.23rem, 3vw, 1.65rem); letter-spacing: -.025em; }
-    .cover-materials { padding: 9px 0 0; }
-    .cover-materials .cover-pairs { margin-block: 10px 6px; }
-    #report .case-summary { margin: 0 0 14px; }
-    .toc { display: flex; flex-wrap: wrap; gap: 8px 20px; padding-block: 15px; font-size: .9rem; }
-    section { padding-block: clamp(25px, 5vw, 52px); border-bottom: 1px solid var(--border); }
-    section > h2 { margin-bottom: 18px; }
-    .post-layout, .duo { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; align-items: start; }
-    .card { background: var(--paper); border: 1px solid var(--border); padding: clamp(15px, 2.8vw, 25px); border-radius: 8px; }
-    .post { border-top: 4px solid var(--accent); }
-    .post h3 { margin-block: 13px; }
-    .post p { margin-bottom: 10px; }
-    .post .hashtags { color: #394980; font-weight: 650; }
-    .ad-label { color: var(--accent); font-weight: 760; font-size: .84rem; }
-    .pin { border-top: 1px solid var(--border); padding-top: 12px; margin-top: 13px; }
-    .copy { display: inline-block; margin-top: 12px; padding: 7px 12px; font: inherit; font-weight: 650; border: 1px solid var(--border); border-radius: 4px; background: var(--paper); color: var(--ink); cursor: pointer; }
-    .feedback { font-size: .82rem; margin-left: 8px; }
-    .table-wrap { max-width: 100%; overflow-x: auto; }
-    table { width: 100%; border-collapse: collapse; text-align: left; font-size: .91rem; }
-    th, td { padding: .68rem .6rem; border-bottom: 1px solid var(--border); vertical-align: top; }
-    th { text-align: left; background: var(--ice); }
-    .script-table { min-width: 540px; }
-    .script-table td:first-child { white-space: nowrap; font-weight: 700; }
-    .note, figcaption { font-size: .85rem; color: var(--muted); margin-top: .8rem; }
-    .checklist { margin: .7rem 0 0; padding-left: 1.2em; }
-    .checklist li + li { margin-top: .45rem; }
-    details { margin-top: 12px; }
-    summary { cursor: pointer; font-weight: 700; text-decoration: underline; text-underline-offset: .2em; }
-    details p { margin-top: .65rem; }
-    .bar-list { display: grid; gap: 11px; margin-block: 12px 6px; }
-    .bar { display: grid; grid-template-columns: 18px minmax(0,1fr) 46px; gap: 8px; align-items: center; font-size: .85rem; font-weight: 700; }
-    .track { background: #e8e5eb; border-radius: 2px; height: 10px; overflow: hidden; }
-    .track i { display: block; height: 100%; background: var(--accent); }
-    .track .bar-b { background: #6e789d; }
-    .decision { margin-top: 14px; background: var(--ruby); border-left: 3px solid var(--accent); padding: 13px 16px; }
-    .sources { margin: .5rem 0 0; padding-left: 1.2em; }
-    footer { padding-block: 16px 25px; font-size: .86rem; }
-    :lang(zh-CN) { word-break: normal; font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; }
-    @media (min-width: 820px) {
-      .hero { align-items: center; }
-      .hero img { object-position: center; }
-      .hero::after { background: linear-gradient(90deg, transparent 30%, #22233838 48%, #222338de 69%, #222338f5 100%); }
-      .hero-copy { width: 100%; padding-left: min(58vw, 680px); }
-      .hero h1 { font-size: clamp(2.8rem, 5.1vw, 4.6rem); }
-    }
-    @media (max-width: 675px) {
-      .post-layout, .duo { grid-template-columns: 1fr; }
-      .project-context { grid-template-columns: 1fr 1fr; gap: 12px; }
-      .project-context > div:last-child { grid-column: 1 / -1; }
-      .hero { min-height: 460px; }
-      .hero img { object-position: 44% center; }
-      .brand { font-size: .74rem; }
-      .disclosure { margin-left: 5px; }
-    }
+    :root { color-scheme: light; --ink:#222943; --muted:#525a68; --line:#d9dce3; --paper:#fff; --tint:#eef1f7; }
+    * { box-sizing:border-box; }
+    html { scroll-padding-top:18px; }
+    body { margin:0; background:#fbfaf8; color:var(--ink); font:16px/1.65 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif; word-break:keep-all; overflow-wrap:anywhere; }
+    a { color:#2e4578; text-underline-offset:.2em; }
+    a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible { outline:3px solid #334d84; outline-offset:3px; }
+    .wrap { width:min(100%,1000px); margin-inline:auto; padding-inline:clamp(17px,5vw,51px); }
+    .top { display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px 15px; border-bottom:1px solid var(--line); padding-block:14px; color:var(--muted); font-size:.86rem; }
+    .top a { text-decoration:none; font-weight:700; }
+    h1,h2,h3,p,figure { margin:0; }
+    h1 { font-size:clamp(2rem,4.7vw,3.3rem); line-height:1.18; letter-spacing:-.055em; margin-block:8px 14px; }
+    h2 { margin-bottom:14px; font-size:clamp(1.43rem,3.3vw,2rem); line-height:1.25; letter-spacing:-.04em; }
+    h3 { font-size:1.08rem; margin-bottom:5px; line-height:1.4; }
+    .intro { padding-block:clamp(26px,6vw,55px); }
+    .brand { color:#3a4d77; font-size:.82rem; font-weight:750; letter-spacing:.12em; }
+    .meta { margin-top:12px; font-size:.88rem; color:var(--muted); }
+    .intro p,.text { max-width:68ch; }
+    p + p { margin-top:.55em; }
+    .toc { display:flex; gap:8px 18px; flex-wrap:wrap; padding-bottom:18px; font-size:.89rem; }
+    section { border-top:1px solid var(--line); padding-block:clamp(23px,4.4vw,40px); }
+    .cols { display:grid; gap:14px; grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .card { padding:clamp(13px,2.5vw,21px); background:var(--paper); border:1px solid var(--line); border-radius:6px; }
+    .sample { background:var(--tint); }
+    .spaced { margin-top:14px; }
+    .note,figcaption { font-size:.87rem; color:var(--muted); margin-top:8px; }
+    .scroll { width:100%; overflow-x:auto; }
+    table { border-collapse:collapse; width:100%; min-width:480px; font-size:.89rem; text-align:left; }
+    th,td { padding:.59em .66em; border-bottom:1px solid var(--line); vertical-align:top; }
+    th { background:var(--tint); }
+    .photo { width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; object-position:42% center; display:block; border-radius:5px; }
+    ul,ol { padding-left:1.28em; margin:.55rem 0 0; }
+    li + li { margin-top:.3rem; }
+    button { cursor:pointer; font:inherit; font-size:.88rem; background:var(--paper); color:var(--ink); border:1px solid #acb5c9; border-radius:4px; padding:.4em .7em; }
+    .copy-line { margin-top:12px; display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+    .copy-line span { font-size:.82rem; }
+    details { margin-top:12px; }
+    summary { cursor:pointer; color:#2e4578; font-weight:650; }
+    details p { margin-top:7px; }
+    footer { border-top:1px solid var(--line); padding-block:14px 24px; font-size:.87rem; }
+    :lang(zh-CN) { word-break:normal; font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif; }
+    @media (max-width:640px) { .cols { grid-template-columns:1fr; } }
   </style>
 </head>
-<body>
-<header class="top wrap" id="top">
-  <a href="./">← 포트폴리오 홈</a>
-  <span>모의 프로젝트 · 집행 기록과 성과는 시뮬레이션</span>
-</header>
-<main>
-  <div class="hero" aria-labelledby="ad-title">
-    <img src="lumeven-hero.jpg" alt="아침 화장대에서 손에 밀크 토너를 덜어 쓰는 가상 중국 크리에이터의 광고 시안" fetchpriority="high" width="1500" height="844">
-    <div class="wrap hero-copy">
-      <span class="brand">LUMEVEN FORM</span><span class="disclosure" lang="zh-CN">广告样片</span>
-      <h1 id="ad-title" lang="zh-CN">早八妆前，<br>先拍一层。</h1>
-      <p lang="zh-CN">01 Milk Essence Toner × 柚宁的早八化妆台</p>
+<body id="top">
+  <header class="wrap top"><a href="./">← 포트폴리오 홈</a><span>가상 브랜드 개인 프로젝트</span></header>
+  <main class="wrap">
+    <div class="intro">
+      <p class="brand">LUMEVEN FORM</p>
+      <h1>밀크 토너의 샤오홍슈<br>브랜드 계정 운영 기획</h1>
+      <p>처음 보는 토너에 대해 사람들이 무엇을 궁금해하는지 살펴보고, 브랜드 계정의 첫 게시물에서 그 질문에 답하는 4주 운영안입니다.</p>
+      <p class="meta">01 Milk Essence Toner, 150 mL 가상 제품 / 중국어 게시물 기획, 댓글 응대, 주간 기록</p>
     </div>
-  </div>
-  <div class="wrap">
-    <dl class="project-context">
-      <div><dt>제품</dt><dd>01 Milk Essence Toner · 150 mL</dd></div>
-      <div><dt>협업 계정</dt><dd lang="zh-CN">柚宁的早八化妆台 · 虚构账号</dd></div>
-      <div><dt>집행 범위</dt><dd>중국 본토 샤오홍슈 · 25초 광고 · 21일</dd></div>
-    </dl>
-    <nav class="toc" aria-label="광고 사례 목차">
-      <a href="#work">최종 결과물</a>
-      <a href="#notes">제작 노트</a>
-      <a href="#report">모의 집행 결과</a>
-    </nav>
+    <nav class="toc" aria-label="프로젝트 목차"><a href="#research">시장 조사</a><a href="#work">계정과 게시물</a><a href="#launch">4주 운영</a><a href="#report">반응과 개선</a><a href="#creator">협업 검토</a></nav>
 
-    <div class="case-part" id="work" aria-labelledby="work-title">
-      <h2 class="part-title" id="work-title">최종 결과물</h2>
-    <section id="ad" class="part-section">
-      <h3 class="subhead">샤오홍슈 게시물 원고</h3>
-      <div class="post-layout">
-        <article class="card post" lang="zh-CN">
-          <div id="post-copy">
-            <div class="ad-label">广告｜LUMEVEN FORM 品牌合作</div>
-            <h3>早八妆前，我先拍一层乳状水</h3>
-            <p>早上八点要出门，我把妆前这一步拍给你看。洁面后，先把乳状水倒在掌心，轻拍一层，再接着上防晒。</p>
-            <p>近镜头给你看两次：倒出来的样子、拍开之后的样子。用量按自己的习惯来。想看我怎么接底妆？留言告诉我你最想看哪一步。</p>
-            <p class="hashtags">#早八妆前 #乳状爽肤水 #通勤妆前</p>
-          </div>
-          <p class="pin"><b>置顶评论</b>｜镜头里只演示了妆前的一层用法。需要对照用量的话，可以回看第 8 秒的掌心特写。</p>
-          <button class="copy" type="button" data-copy="post-copy" lang="ko">중국어 원고 복사</button><span id="copy-feedback" class="feedback" aria-live="polite"></span>
+    <section id="research">
+      <h2>시장과 경쟁 제품 살펴보기</h2>
+      <p class="text">중국 국가통계국의 2025년 집계에서 일정 규모 이상 사업체의 화장품류 소매액은 전년보다 5.1% 늘었습니다. 중국 본토 샤오홍슈에서는 아침 화장 순서나 토너 제형을 검색하는 사람을 첫 독자로 설정했습니다.</p>
+      <div class="scroll spaced" role="region" tabindex="0" aria-label="경쟁 제품 소개 비교">
+        <table><thead><tr><th scope="col">참고 제품</th><th scope="col">공식 제품 설명에서 본 점</th><th scope="col">내 게시물에 반영할 내용</th></tr></thead><tbody>
+          <tr><td>라네즈 크림 스킨</td><td>밀크 타입의 제형을 앞에 보여줍니다. <a href="#src-laneige">출처</a></td><td>첫 표지에 우윳빛 제형이 보이는 컷을 사용합니다.</td></tr>
+          <tr><td>큐렐 수분 토너 Ⅱ</td><td>중국 공식 페이지에서 용량과 1회 펌프 횟수를 안내합니다. <a href="#src-curel">출처</a></td><td>우리 제품은 손바닥에 한 번 덜어 쓰는 양을 사진으로 보여줍니다.</td></tr>
+        </tbody></table>
+      </div>
+      <p class="note">비교 범위는 공식 제품 소개입니다. 샤오홍슈에서는 <span lang="zh-CN">妆前保湿、乳状爽肤水怎么用</span>을 각각 검색해 관련 노트 5개씩의 제목, 표지, 반복 댓글 질문을 기록하는 방식으로 추가 조사합니다. 순위나 검색량은 가정하지 않았습니다.</p>
+    </section>
+
+    <section id="work">
+      <h2>브랜드 계정과 첫 게시물</h2>
+      <div class="cols">
+        <div class="card sample"><h3>계정 소개 예시</h3><div lang="zh-CN"><p><strong>LUMEVEN FORM 护肤</strong></p><p>分享 01 乳状爽肤水的质地、用量和日常护肤顺序。有问题，欢迎在笔记下留言。</p></div><p class="note">실제 개설 시 브랜드명, 로고와 사업자 정보를 확인하고 필요한 전문 계정 자격을 검토합니다.</p></div>
+        <div class="card"><h3>첫 게시물의 첫 화면</h3><p>제품 사진 위에 질문을 한 줄만 씁니다. 제목과 본문에는 사람들이 검색할 법한 ‘乳状爽肤水’와 ‘妆前’을 자연스럽게 넣습니다. 1장 표지, 2장 손바닥 제형 컷, 3장 사용 순서로 구성합니다.</p></div>
+      </div>
+      <div class="cols spaced">
+        <figure><img src="lumeven-hero.jpg" width="1500" height="844" class="photo" loading="lazy" alt="밀크 토너를 손바닥에 덜어 제형을 보여주는 브랜드 계정용 이미지 시안"><figcaption>브랜드 계정 게시물에 사용할 생성 이미지 시안</figcaption></figure>
+        <article class="card sample">
+          <div id="post-copy" lang="zh-CN"><h3>乳状爽肤水怎么用？妆前先看这三步</h3><p>洁面后，把 01 乳状爽肤水倒在掌心，轻轻拍开。第二张图看质地，第三张图看顺序：洁面 → 乳状爽肤水 → 防晒。</p><p>你更想看一次用多少，还是想知道什么时候涂防晒？可以在评论区告诉我们。</p><p>#乳状爽肤水 #妆前护肤 #护肤步骤</p></div>
+          <div class="copy-line"><button type="button" id="copy-post">중국어 원고 복사</button><span id="copy-feedback" aria-live="polite"></span></div>
         </article>
-        <div class="cover-materials">
-          <h3>표지 2안</h3>
-      <div class="cover-pairs" aria-label="테스트에 사용한 표지 시안 두 가지">
-        <figure class="cover-example"><img src="lumeven-hero.jpg" alt="" width="1500" height="844" loading="lazy"><b lang="zh-CN">早八妆前，<br>先拍一层</b><figcaption>A · 출근 상황형</figcaption></figure>
-        <figure class="cover-example"><img src="lumeven-hero.jpg" alt="" width="1500" height="844" loading="lazy"><b lang="zh-CN">乳状爽肤水<br>怎么用？</b><figcaption>B · 제품 사용법형</figcaption></figure>
-      </div>
-          <p class="note">같은 이미지에 표지 문구만 바꿨습니다.</p>
-        </div>
       </div>
     </section>
 
-    <section id="shoot" class="part-section">
-      <h3 class="subhead">25초 영상 콘티</h3>
-      <div class="table-wrap" tabindex="0" role="region" aria-label="25초 영상 콘티 표">
-        <table class="script-table">
-          <thead><tr><th scope="col">타임코드</th><th scope="col">화면·촬영</th><th scope="col">중국어 내레이션·자막</th></tr></thead>
-          <tbody>
-            <tr><td>00–03초</td><td>8:00 알림에서 화장대로 컷. 제품 라벨과 광고 표기를 첫 화면에 노출.</td><td lang="zh-CN">早八要出门，妆前这一步我怎么做？<br>屏幕标识：广告｜品牌合作</td></tr>
-            <tr><td>03–08초</td><td>병을 기울여 손바닥에 덜기. 흰색 타월을 배경으로 제형이 떨어지는 모습을 근접 촬영.</td><td lang="zh-CN">先倒一点在手心，给你看它流下来是什么样。</td></tr>
-            <tr><td>08–15초</td><td>손바닥 사용량 근접 화면 뒤 뺨에 가볍게 눌러 바르는 자연광 컷.</td><td lang="zh-CN">我先拍一层。这里给你看一下我的用量。</td></tr>
-            <tr><td>15–21초</td><td>같은 자리에서 자막으로 순서 정리. 자외선차단제는 상표가 보이지 않게 배치.</td><td lang="zh-CN">洁面 → 乳状水 → 防晒。这就是我今天的顺序。</td></tr>
-            <tr><td>21–25초</td><td>제품과 한 줄 CTA. 우측 앱 버튼 영역을 피해 자막 배치.</td><td lang="zh-CN">想看下一步怎么接底妆？先收藏，评论告诉我。</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="note">세로 영상 9:16 · 1080×1920. 색과 조명은 컷마다 동일하게 유지합니다.</p>
+    <section id="launch">
+      <h2>4주 운영 순서</h2>
+      <div class="scroll" role="region" aria-label="4주 운영 일정" tabindex="0"><table><thead><tr><th scope="col">주차</th><th scope="col">할 일</th><th scope="col">남길 작업물</th></tr></thead><tbody>
+        <tr><td>1주</td><td>검색어와 경쟁 제품 소개를 정리하고, 계정 이름과 소개 문구 초안을 만듭니다.</td><td>키워드 목록, 경쟁 비교표, 계정 소개</td></tr>
+        <tr><td>2주</td><td>사용 순서를 카드로 소개합니다. 게시 후 댓글에 답하고 사용량이나 순서 질문을 기록합니다.</td><td>사용 순서 카드 1건, 댓글 메모</td></tr>
+        <tr><td>3주</td><td>제품을 손에 덜어 제형을 보여주는 짧은 영상 1건을 올립니다. 가장 많이 나온 질문 하나를 별도 이미지 게시물로 정리합니다.</td><td>제형 영상 1건, FAQ 이미지 1건</td></tr>
+        <tr><td>4주</td><td>노트별 게시 7일 지표를 모아, 다음에 다시 만들 게시물 1건과 바꿀 부분을 정합니다.</td><td>노트별 기록표, 다음 콘텐츠 초안</td></tr>
+      </tbody></table></div>
+      <p class="note">첫 운영 기간에는 자연 유입을 봅니다. 제품 정보, 효능 문구와 공개 일정은 브랜드 담당자 확인을 거치는 것으로 설정했습니다.</p>
     </section>
 
-    </div>
-    <div class="case-part notes-part" id="notes" aria-labelledby="notes-title">
-      <h2 class="part-title" id="notes-title">제작 노트</h2>
-      <section id="brief" class="part-section">
-        <h3 class="subhead">왜 출근 전 토너 사용 장면을 골랐나</h3>
-        <p>샤오홍슈에서 처음 보는 토너라면 제품명보다 <b>얼마나 덜어 쓰는지, 어느 단계에 쓰는지</b>가 궁금할 거라고 봤어요. 그래서 출근 전 화장대를 배경으로 잡고, 제품 설명 대신 손바닥에 토너를 덜어 쓰는 장면을 길게 보여주도록 구성했습니다.</p>
-        <p class="note">담당 범위 · 광고 시안, 중국어 원고, 크리에이터 브리프, 영상 콘티, 표지 테스트 설계</p>
-      </section>
-    <section id="creator" class="part-section">
-      <h3 class="subhead">크리에이터 협업 메모</h3>
-      <div class="duo">
-        <div class="card">
-          <h3 lang="zh-CN">柚宁的早八化妆台</h3>
-          <p>평소 출근 준비 영상을 올리는 가상 크리에이터예요. 화장대와 촬영 방식이 광고에도 그대로 이어지면 제형을 보여주는 손 클로즈업이 평소 콘텐츠에 자연스럽게 들어간다고 판단했습니다.</p>
-          <details>
-            <summary>중국어 섭외 메시지</summary>
-            <p lang="zh-CN">柚宁你好！想邀请你拍一条 25 秒的早八妆前笔记。希望保留你的通勤节奏，核心镜头是掌心用量和上脸过程。请分别报价笔记发布、两版封面和 30 天站内投放授权，并提供可交初稿及发布的时间。修改暂按一轮排期，体验感由你按实际情况表达。方便的话，也想看看你最近两条同类内容。</p>
-          </details>
-        </div>
-        <div class="card">
-          <h3>납품·검수 조건</h3>
-          <ul class="checklist">
-            <li>25초 영상 1편, 표지 2안, 간체 중국어 자막 및 게시물 원고. 초안 피드백 1회.</li>
-            <li>브랜드가 검수할 항목은 제품명, 사용법, 표시 문구, 상품 연결 및 유료 배포 권한이다.</li>
-            <li>유료 배포는 샤오홍슈 안에서 30일로 가정한다. 원본 재편집, 외부 채널 전재, 연장은 별도 합의한다.</li>
-            <li>립싱크·자막이 일치하는지 확인하고, 효능 단정·피부 보정·오해를 부르는 전후 비교를 검수에서 걸러낸다.</li>
-          </ul>
-        </div>
-      </div>
+    <section id="report">
+      <h2>트래픽과 댓글을 다음 글에 쓰는 법</h2>
+      <p class="text">게시 24시간에는 댓글을 확인하고, 게시 7일 차에는 열람·저장·댓글을 기록합니다. 검색 유입이 계정 통계에 표시되면 함께 적습니다. 저장률은 저장 수를 열람 수로 나눕니다.</p>
+      <div class="scroll spaced" role="region" tabindex="0" aria-label="게시물 지표 기록 예시"><table><thead><tr><th scope="col">게시물</th><th scope="col">열람</th><th scope="col">저장</th><th scope="col">저장률</th><th scope="col">댓글에서 나온 질문</th></tr></thead><tbody>
+        <tr><td>사용 순서 카드</td><td>120</td><td>12</td><td>10.0%</td><td>한 번에 얼마나 쓰나요?</td></tr>
+        <tr><td>제형 영상</td><td>90</td><td>4</td><td>4.4%</td><td>선크림 전에 쓰나요?</td></tr>
+      </tbody></table></div>
+      <p class="note">기록 양식을 보여주기 위한 예시 수치입니다. 실제 계정 운영 결과는 없습니다.</p>
+      <p class="spaced"><strong>다음 게시물 예시</strong>　사용 순서 카드에 손바닥 사용량 컷을 한 장 더 넣습니다. 형식과 게시일이 다른 두 글의 차이는 다음 글의 소재를 고르는 데만 사용합니다.</p>
     </section>
 
-    <section id="launch" class="part-section">
-      <h3 class="subhead">운영 기록과 예산</h3>
-      <div class="duo">
-        <div class="card">
-          <h3>21일 일정 · 모의 집행</h3>
-          <ol class="checklist">
-            <li><b>D1–D5 · 브리프 확정</b>　출근 루틴을 메시지로 잡고 제작비, 사용권과 고정 광고 표기를 브리프에 명시했다.</li>
-            <li><b>D6–D12 · 1차 검수와 수정</b>　검수 시나리오에서 ‘底妆更服帖’ 문구를 삭제하고 손바닥 사용량 컷을 8초 지점에 배치했다. 두 표지는 같은 이미지에 문구만 바꿨다.</li>
-            <li><b>D13 · 게시</b>　25초 광고본, 중국어 게시물과 고정 댓글을 게시본으로 정리했다.</li>
-            <li><b>D14–D20 · 유료 테스트</b>　7일간 표지 A/B에 ¥1,000씩 배정했다. D21에 열람률과 저장률을 비교해 잔여 예산을 판단했다.</li>
-          </ol>
-        </div>
-        <div class="card">
-          <h3>가상 예산 ¥10,000</h3>
-          <table>
-            <thead><tr><th scope="col">항목</th><th scope="col">가정 금액</th></tr></thead>
-            <tbody>
-              <tr><td>크리에이터 제작·게시</td><td>¥4,800</td></tr>
-              <tr><td>30일 샤오홍슈 배포 사용권</td><td>¥900</td></tr>
-              <tr><td>표지·자막·최종 편집</td><td>¥1,300</td></tr>
-              <tr><td>유료 배포 테스트 ¥2,000 + 확대용 ¥500</td><td>¥2,500</td></tr>
-              <tr><td>샘플·배송·예비비</td><td>¥500</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
+    <section id="creator">
+      <h2>크리에이터 협업은 언제 볼까</h2>
+      <p class="text">자사 계정에서 같은 질문이 두 번 이상 나오면, 그 질문을 자기 루틴 안에서 보여줄 수 있는 크리에이터를 찾아봅니다. 처음에는 샘플 협업 1건의 가능성을 검토하고, 실제 진행은 브랜드 승인 후 샤오홍슈 蒲公英의 자격·표기 요건을 확인합니다.</p>
+      <details><summary>문의 전 확인할 항목</summary><p>최근 게시물의 주제와 댓글, 제품 시연 방식, 협업비와 광고 표기, 게시 일정 및 이미지 재사용 가능 범위를 확인합니다. 섭외 결과와 견적은 이 기획에서 가정하지 않았습니다.</p></details>
     </section>
 
-    <section id="report" class="part-section">
-      <h3 class="subhead">7일 유료 테스트 결과 · 시뮬레이션</h3>
-    <div class="case-summary" aria-label="21일 모의 집행 주요 수치">
-      <div><strong>50,000회</strong><span>유료 노출 · 두 소재 합계</span></div>
-      <div><strong>231회</strong><span>저장 · 전체 저장률 3.85%</span></div>
-      <div><strong>+18.2%</strong><span>A의 상대 열람률 개선 · B 대비</span></div>
-    </div>
-      <p>두 표지에 같은 영상과 예산을 배정했습니다. 게시 후 7일 동안 어느 문구가 더 많이 열리고, 열린 뒤에도 저장으로 이어지는지 비교했습니다.</p>
-      <div class="table-wrap" tabindex="0" role="region" aria-label="표지 A와 B 모의 성과 비교표">
-        <table class="script-table">
-          <thead><tr><th scope="col">모의 성과</th><th scope="col" lang="zh-CN">A · 早八妆前，先拍一层</th><th scope="col" lang="zh-CN">B · 乳状爽肤水怎么用？</th></tr></thead>
-          <tbody>
-            <tr><td>테스트 배포비</td><td>¥1,000</td><td>¥1,000</td></tr>
-            <tr><td>노출</td><td>25,000</td><td>25,000</td></tr>
-            <tr><td>열람 · 열람률</td><td>3,250 · 13.0%</td><td>2,750 · 11.0%</td></tr>
-            <tr><td>저장 · 저장률</td><td>143 · 4.4%</td><td>88 · 3.2%</td></tr>
-            <tr><td>저장당 배포비</td><td>¥6.99</td><td>¥11.36</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <figure class="bar-list" aria-label="표지별 가상 열람률. 공통 눈금 0부터 15퍼센트까지">
-        <div class="bar"><span>A</span><span class="track" aria-hidden="true"><i style="width:86.67%"></i></span><span>13.0%</span></div>
-        <div class="bar"><span>B</span><span class="track" aria-hidden="true"><i class="bar-b" style="width:73.33%"></i></span><span>11.0%</span></div>
-      </figure>
-      <p class="note">열람률 = 열람 ÷ 노출. 저장률 = 저장 ÷ 열람. 저장당 배포비는 유료 매체비만 반영했다. 합계는 노출 50,000회, 열람 6,000회, 저장 231회다. 표와 그래프는 모의 데이터다.</p>
-      <div class="decision"><b>D21 결정 · 잔여 ¥500을 표지 A에 배정</b><br>A는 표지당 노출 5,000회, 상대 열람률 +15%, 저장률 4% 기준을 모두 통과했다. B 대비 열람률은 2.0%p(+18.2%), 저장률은 1.2%p 높았다. 확대 집행분은 이 표에 포함하지 않았다.</div>
-      <details><summary>회고 · 다음 소재에서 바꿀 점</summary><p>전체 저장률은 3.85%였다. 다음 테스트에서는 우세한 A 표지를 고정하고 손바닥 사용량 컷을 앞당긴 버전을 비교한다. 표지 테스트만으로 저장 차이의 원인을 알 수 없으므로, 후속 테스트는 영상 초반의 컷 순서 한 가지만 바꾼다. 구매·매출 효과는 측정하지 않았다.</p></details>
-    </section>
-
-    </div>
     <section id="sources">
       <h2>참고 자료</h2>
-      <ul class="sources">
-        <li><a href="https://pgy.xiaohongshu.com/faq">샤오홍슈 蒲公英 도움말</a> · 브랜드 협업, 콘텐츠 심사, 상품 연결 요건.</li>
-        <li><a href="https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_d93a579afd45413e8576e4623fab348f.html">중국 국가시장감독관리총국 · 인터넷 광고 관리방법 제9조</a> · 체험·리뷰형 광고의 식별 및 구매 수단 연결 시 표기 기준.</li>
+      <ul>
+        <li><a href="https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962323.html">중국 국가통계국, 2025년 소비재 소매 통계</a></li>
+        <li id="src-laneige"><a href="https://int.laneige.com/products/cream-skin-cerapeptide-refiner">라네즈 공식 제품 페이지, 크림 스킨</a></li>
+        <li id="src-curel"><a href="https://www.kao.com/cn/products/curel/crl_lotion_01/">가오 중국 공식 제품 페이지, 큐렐 수분 토너 Ⅱ</a></li>
+        <li><a href="https://e.xiaohongshu.com/m/product">샤오홍슈 공식 비즈니스 제품 안내</a> 및 <a href="https://pgy.xiaohongshu.com/faq">蒲公英 도움말</a></li>
       </ul>
-      <p class="note">가상 브랜드와 크리에이터를 사용한 독립 포트폴리오 사례다. 광고 게시, 계약 체결, 실제 판매나 광고비 지출은 발생하지 않았다.</p>
     </section>
-  </div>
-</main>
-<footer class="wrap"><a href="#top">맨 위로 ↑</a></footer>
-<script>
-  const copyButton = document.querySelector('[data-copy]');
-  const feedback = document.querySelector('#copy-feedback');
-
-  copyButton.addEventListener('click', async () => {
-    const post = document.getElementById(copyButton.dataset.copy);
-    const text = Array.from(post.children, line => line.textContent.trim()).join('\n\n');
-
-    try {
-      await navigator.clipboard.writeText(text);
-      feedback.textContent = '원고를 복사했어요.';
-    } catch {
-      const selection = window.getSelection();
-      const range = document.createRange();
-      range.selectNodeContents(post);
-      selection.removeAllRanges();
-      selection.addRange(range);
-      feedback.textContent = '원고를 선택했어요. 복사 단축키를 사용하세요.';
-    }
-  });
-</script>
+  </main>
+  <footer class="wrap"><a href="#top">맨 위로 ↑</a></footer>
+  <script>
+    const copyButton = document.querySelector('#copy-post');
+    const feedback = document.querySelector('#copy-feedback');
+    copyButton.addEventListener('click', async () => {
+      const post = document.getElementById('post-copy');
+      const text = Array.from(post.children, item => item.textContent.trim()).join('\n\n');
+      try {
+        await navigator.clipboard.writeText(text);
+        feedback.textContent = '원고를 복사했어요.';
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(post);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        feedback.textContent = '원고를 선택했어요. 복사 단축키를 사용하세요.';
+      }
+    });
+  </script>
 </body>
 </html>
