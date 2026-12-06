@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="가상 화장품 브랜드 LUMEVEN FORM의 밀크 토너 샤오홍슈 자사 계정 운영 기획">
-  <title>LUMEVEN FORM | 샤오홍슈 브랜드 계정 운영 기획</title>
+  <title>LUMEVEN FORM | 밀크 토너의 제형을 보여주는 샤오홍슈 기획</title>
   <style>
     :root { color-scheme: light; --ink:#222943; --muted:#525a68; --line:#d9dce3; --paper:#fff; --tint:#eef1f7; }
     * { box-sizing:border-box; }
@@ -24,6 +24,25 @@
     .meta { margin-top:12px; font-size:.88rem; color:var(--muted); }
     .intro p,.text { max-width:68ch; }
     p + p { margin-top:.55em; }
+    .feature-intro { display:grid; grid-template-columns:1fr 1.06fr; gap:clamp(18px,5vw,52px); align-items:center; }
+    .feature-copy { min-width:0; }
+    .feature-shot { position:relative; isolation:isolate; display:flex; align-items:end; aspect-ratio:4/3; background:#202844; overflow:hidden; border-radius:7px; color:#fff; }
+    .feature-shot img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:41% center; z-index:-2; }
+    .feature-shot::after { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(0deg,#171b30 0%,#1c2139c9 20%,#20253c22 46%,transparent 64%); }
+    .feature-shot figcaption { margin:0; padding:16px clamp(13px,3vw,24px); color:inherit; }
+    .feature-shot span { display:block; font-size:.66rem; letter-spacing:.13em; font-weight:730; margin-bottom:4px; }
+    .feature-shot strong { display:block; line-height:1.2; font-size:clamp(1.26rem,2.7vw,2.1rem); }
+    .view-post { display:inline-flex; gap:10px; align-items:center; margin-top:17px; padding:.48em .8em; background:#283554; color:white; border-radius:4px; text-decoration:none; font-size:.88rem; font-weight:680; }
+    .post-grid { display:grid; grid-template-columns:1.14fr 1fr; gap:16px; align-items:start; }
+    .post { border-top:3px solid #3b4f79; }
+    .hashtags { color:#334a77; font-size:.86rem; }
+    .shotlist { border-top:1px solid var(--line); }
+    .shotline { display:grid; grid-template-columns:76px minmax(0,1fr); gap:10px; align-items:start; padding:10px 0; border-bottom:1px solid var(--line); }
+    .shotline span { background:var(--tint); padding:4px 5px; border-radius:3px; text-align:center; font-weight:680; font-size:.77rem; }
+    .shotline h3 { margin-bottom:2px; font-size:.97rem; }
+    .shotline p { font-size:.88rem; color:var(--muted); }
+    .beginner { padding:12px 15px; background:#f2f1ee; border-radius:5px; }
+    .account { display:grid; grid-template-columns:1.1fr 1fr; align-items:center; gap:12px; }
     .toc { display:flex; gap:8px 18px; flex-wrap:wrap; padding-bottom:18px; font-size:.89rem; }
     section { border-top:1px solid var(--line); padding-block:clamp(23px,4.4vw,40px); }
     .cols { display:grid; gap:14px; grid-template-columns:repeat(2,minmax(0,1fr)); }
@@ -46,67 +65,83 @@
     details p { margin-top:7px; }
     footer { border-top:1px solid var(--line); padding-block:14px 24px; font-size:.87rem; }
     :lang(zh-CN) { word-break:normal; font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif; }
-    @media (max-width:640px) { .cols { grid-template-columns:1fr; } }
+    @media (max-width:680px) { .feature-intro, .post-grid, .account { grid-template-columns:1fr; } .feature-shot { aspect-ratio:5/4; } }
   </style>
 </head>
 <body id="top">
   <header class="wrap top"><a href="./">← 포트폴리오 홈</a><span>가상 브랜드 개인 프로젝트</span></header>
   <main class="wrap">
-    <div class="intro">
-      <p class="brand">LUMEVEN FORM</p>
-      <h1>밀크 토너의 샤오홍슈<br>브랜드 계정 운영 기획</h1>
-      <p>처음 보는 토너에 대해 사람들이 무엇을 궁금해하는지 살펴보고, 브랜드 계정의 첫 게시물에서 그 질문에 답하는 4주 운영안입니다.</p>
-      <p class="meta">01 Milk Essence Toner, 150 mL 가상 제품 / 중국어 게시물 기획, 댓글 응대, 주간 기록</p>
-    </div>
-    <nav class="toc" aria-label="프로젝트 목차"><a href="#research">시장 조사</a><a href="#work">계정과 게시물</a><a href="#launch">4주 운영</a><a href="#report">반응과 개선</a><a href="#creator">협업 검토</a></nav>
-
-    <section id="research">
-      <h2>시장과 경쟁 제품 살펴보기</h2>
-      <p class="text">중국 국가통계국의 2025년 집계에서 일정 규모 이상 사업체의 화장품류 소매액은 전년보다 5.1% 늘었습니다. 중국 본토 샤오홍슈에서는 아침 화장 순서나 토너 제형을 검색하는 사람을 첫 독자로 설정했습니다.</p>
-      <div class="scroll spaced" role="region" tabindex="0" aria-label="경쟁 제품 소개 비교">
-        <table><thead><tr><th scope="col">참고 제품</th><th scope="col">공식 제품 설명에서 본 점</th><th scope="col">내 게시물에 반영할 내용</th></tr></thead><tbody>
-          <tr><td>라네즈 크림 스킨</td><td>밀크 타입의 제형을 앞에 보여줍니다. <a href="#src-laneige">출처</a></td><td>첫 표지에 우윳빛 제형이 보이는 컷을 사용합니다.</td></tr>
-          <tr><td>큐렐 수분 토너 Ⅱ</td><td>중국 공식 페이지에서 용량과 1회 펌프 횟수를 안내합니다. <a href="#src-curel">출처</a></td><td>우리 제품은 손바닥에 한 번 덜어 쓰는 양을 사진으로 보여줍니다.</td></tr>
-        </tbody></table>
+    <div class="intro feature-intro">
+      <div class="feature-copy">
+        <p class="brand">LUMEVEN FORM / 01 MILK ESSENCE TONER</p>
+        <h1>밀크 토너,<br>얼마나 묵직할까?</h1>
+        <p>우윳빛은 크림처럼 보여도, 바를 때 느낌까지 사진 한 장으로 알기는 어렵습니다. 손바닥에 덜어 흐르는 모습부터 얇게 펴지는 장면까지 이어 보여주는 샤오홍슈 브랜드 계정 기획입니다.</p>
+        <p class="meta">가상 제품 150 mL / 메인 콘텐츠는 출근 전 제형 시연</p>
+        <a class="view-post" href="#work">게시물 시안 보기 <span aria-hidden="true">↓</span></a>
       </div>
-      <p class="note">비교 범위는 공식 제품 소개입니다. 샤오홍슈에서는 <span lang="zh-CN">妆前保湿、乳状爽肤水怎么用</span>을 각각 검색해 관련 노트 5개씩의 제목, 표지, 반복 댓글 질문을 기록하는 방식으로 추가 조사합니다. 순위나 검색량은 가정하지 않았습니다.</p>
-    </section>
+      <figure class="feature-shot">
+        <img src="lumeven-hero.jpg" width="1500" height="844" alt="푸른 토너 병에서 손바닥으로 우윳빛 제형을 덜어내는 장면을 연출한 게시물 표지 시안" fetchpriority="high">
+        <figcaption lang="zh-CN"><span>LUMEVEN FORM</span><strong>乳状水上脸会厚吗？<br>先看质地，再决定。</strong></figcaption>
+      </figure>
+    </div>
+    <nav class="toc" aria-label="프로젝트 목차"><a href="#work">게시물과 시안</a><a href="#research">타깃과 차별점</a><a href="#launch">4주 운영</a><a href="#report">반응과 개선</a><a href="#creator">협업 검토</a></nav>
 
     <section id="work">
-      <h2>브랜드 계정과 첫 게시물</h2>
-      <div class="cols">
-        <div class="card sample"><h3>계정 소개 예시</h3><div lang="zh-CN"><p><strong>LUMEVEN FORM 护肤</strong></p><p>分享 01 乳状爽肤水的质地、用量和日常护肤顺序。有问题，欢迎在笔记下留言。</p></div><p class="note">실제 개설 시 브랜드명, 로고와 사업자 정보를 확인하고 필요한 전문 계정 자격을 검토합니다.</p></div>
-        <div class="card"><h3>첫 게시물의 첫 화면</h3><p>제품 사진 위에 질문을 한 줄만 씁니다. 제목과 본문에는 사람들이 검색할 법한 ‘乳状爽肤水’와 ‘妆前’을 자연스럽게 넣습니다. 1장 표지, 2장 손바닥 제형 컷, 3장 사용 순서로 구성합니다.</p></div>
-      </div>
-      <div class="cols spaced">
-        <figure><img src="lumeven-hero.jpg" width="1500" height="844" class="photo" loading="lazy" alt="밀크 토너를 손바닥에 덜어 제형을 보여주는 브랜드 계정용 이미지 시안"><figcaption>브랜드 계정 게시물에 사용할 생성 이미지 시안</figcaption></figure>
-        <article class="card sample">
-          <div id="post-copy" lang="zh-CN"><h3>乳状爽肤水怎么用？妆前先看这三步</h3><p>洁面后，把 01 乳状爽肤水倒在掌心，轻轻拍开。第二张图看质地，第三张图看顺序：洁面 → 乳状爽肤水 → 防晒。</p><p>你更想看一次用多少，还是想知道什么时候涂防晒？可以在评论区告诉我们。</p><p>#乳状爽肤水 #妆前护肤 #护肤步骤</p></div>
+      <h2>샤오홍슈에 올릴 첫 게시물</h2>
+      <div class="post-grid">
+        <article class="card sample post">
+          <div id="post-copy" lang="zh-CN">
+            <h3>乳状水上脸会厚吗？先看质地，再决定</h3>
+            <p>习惯用清爽型化妆水，看到乳白色就怕厚？把 LUMEVEN FORM 01 乳状水倒在掌心，先看它怎么流动，再看薄薄拍开是什么样。</p>
+            <p>赶时间的早上，可以先从薄薄一层试起。你挑乳状水时，更想看刚拍开的样子，还是叠加防晒后是什么感觉？评论告诉我们。</p>
+            <p class="hashtags">#乳状爽肤水 #妆前保湿 #质地实拍</p>
+          </div>
           <div class="copy-line"><button type="button" id="copy-post">중국어 원고 복사</button><span id="copy-feedback" aria-live="polite"></span></div>
         </article>
+        <div class="shotlist" aria-label="메인 게시물에 들어갈 세 장면">
+          <div class="shotline"><span lang="zh-CN">倒出来</span><div><h3>병에서 덜기</h3><p>손바닥 위에서 흐르는 제형을 가까이 보여줍니다.</p></div></div>
+          <div class="shotline"><span lang="zh-CN">拍开后</span><div><h3>한 겹 펴 바르기</h3><p>같은 조명에서 우윳빛 액이 얇게 퍼지는 모양을 보여줍니다.</p></div></div>
+          <div class="shotline"><span lang="zh-CN">上防晒前</span><div><h3>선크림 전 마무리</h3><p>바로 다음 단계로 넘어가기 전 손등과 피부 표면을 보여줍니다.</p></div></div>
+        </div>
       </div>
+      <details class="beginner"><summary>초보자용 보조 카드 · 세안 뒤부터 선크림까지</summary>
+        <p lang="zh-CN"><strong>第一次用乳状水？</strong> 洁面后轻拍一层；觉得干时可以再用面霜，白天最后涂防晒。</p>
+        <p>이 토너를 어느 단계에 넣는지만 짧게 보여줍니다. 같은 질문이 반복되면 고정 댓글에서 이 카드로 안내합니다.</p>
+      </details>
+    </section>
+
+    <section id="research">
+      <h2>제형을 보여주는 쪽으로 잡은 이유</h2>
+      <p class="text">아침 루틴이 이미 있는 사람에게는 순서보다 <b>지금 쓰는 토너를 바꿨을 때 어떤 느낌일지</b>가 더 궁금할 수 있습니다. ‘크림처럼 무거워 보이지만 토너처럼 얇게 쓰는 제품’을 가상 제품 콘셉트로 잡았습니다. 메인 타깃은 물 토너에 익숙하면서 밀크 토너의 마무리가 궁금한 사람입니다.</p>
+      <div class="scroll spaced" role="region" tabindex="0" aria-label="경쟁 제품과 우리 게시물 표현 비교"><table>
+      <thead><tr><th scope="col">참고 제품</th><th scope="col">공식 제품 소개에서 본 점</th><th scope="col">우리 게시물에 반영한 내용</th></tr></thead>
+      <tbody><tr><td>라네즈 크림 스킨</td><td>밀크 타입을 제형의 특징으로 소개합니다. <a href="#src-laneige">출처</a></td><td>우윳빛을 표지에서 보여주고, 덜었을 때 흐르는 모습까지 이어서 담습니다.</td></tr>
+      <tr><td>큐렐 수분 토너 Ⅱ</td><td>중국 공식 페이지에 1회 사용량이 나와 있습니다. <a href="#src-curel">출처</a></td><td>한 겹을 손등에 펴 바르는 장면으로 처음 쓰는 사람이 양을 가늠할 수 있게 합니다.</td></tr></tbody>
+      </table></div>
+      <p class="note">경쟁 제품과의 차이는 콘텐츠가 답하는 질문입니다. 제형 시연은 가상 제품 설정이며 보습 지속력, 흡수 속도, 밀림 여부는 시험으로 확인하기 전까지 광고 문구에 쓰지 않습니다.</p>
+      <details><summary>샤오홍슈에서 더 확인할 질문</summary><p><span lang="zh-CN">乳状爽肤水黏不黏、妆前保湿搓泥</span>로 검색해 각각 관련 노트 5개의 표지와 댓글을 기록합니다. ‘끈적임’, ‘선크림을 덧발랐을 때 느낌’, ‘사용량’ 중 어떤 질문이 반복되는지 확인해 다음 게시물 소재를 고릅니다.</p></details>
     </section>
 
     <section id="launch">
-      <h2>4주 운영 순서</h2>
-      <div class="scroll" role="region" aria-label="4주 운영 일정" tabindex="0"><table><thead><tr><th scope="col">주차</th><th scope="col">할 일</th><th scope="col">남길 작업물</th></tr></thead><tbody>
-        <tr><td>1주</td><td>검색어와 경쟁 제품 소개를 정리하고, 계정 이름과 소개 문구 초안을 만듭니다.</td><td>키워드 목록, 경쟁 비교표, 계정 소개</td></tr>
-        <tr><td>2주</td><td>사용 순서를 카드로 소개합니다. 게시 후 댓글에 답하고 사용량이나 순서 질문을 기록합니다.</td><td>사용 순서 카드 1건, 댓글 메모</td></tr>
-        <tr><td>3주</td><td>제품을 손에 덜어 제형을 보여주는 짧은 영상 1건을 올립니다. 가장 많이 나온 질문 하나를 별도 이미지 게시물로 정리합니다.</td><td>제형 영상 1건, FAQ 이미지 1건</td></tr>
-        <tr><td>4주</td><td>노트별 게시 7일 지표를 모아, 다음에 다시 만들 게시물 1건과 바꿀 부분을 정합니다.</td><td>노트별 기록표, 다음 콘텐츠 초안</td></tr>
+      <h2>브랜드 계정의 첫 4주</h2>
+      <div class="account card"><div><h3>계정 소개 초안</h3><p lang="zh-CN"><strong>LUMEVEN FORM 护肤</strong><br>分享 01 乳状水的质地和日常叠涂。关于肤感、用量和搭配，欢迎留言。</p></div><p class="note">이름과 로고, 브랜드 정보와 전문 계정 요건을 확인한 뒤 개설하는 설정입니다.</p></div>
+      <div class="scroll spaced" role="region" aria-label="4주 운영 일정" tabindex="0"><table><thead><tr><th scope="col">주차</th><th scope="col">할 일</th><th scope="col">남길 작업물</th></tr></thead><tbody>
+        <tr><td>1주</td><td>경쟁 제품과 검색 질문을 정리하고 계정 소개, 게시물 제목, 표지 문구를 작성합니다.</td><td>질문 목록, 브랜드 계정 소개</td></tr>
+        <tr><td>2주</td><td>‘밀크 토너가 묵직할까?’를 제목으로 제형을 보여주는 게시물을 엽니다. 댓글에서 다음에 보고 싶은 장면을 묻습니다.</td><td>메인 게시물 1건</td></tr>
+        <tr><td>3주</td><td>반복 질문에 답하는 게시물 1건과 초보자용 보습 순서 카드 1건을 준비합니다. 제품의 좋은 점은 각 단계에서 어떻게 쓰는지 한 줄로 설명합니다.</td><td>댓글 답변 콘텐츠와 초보자 카드</td></tr>
+        <tr><td>4주</td><td>게시 후 같은 기간의 열람과 저장, 댓글 질문을 확인하고 재촬영할 장면 하나를 정합니다.</td><td>주간 기록표, 다음 주 게시물 초안</td></tr>
       </tbody></table></div>
-      <p class="note">첫 운영 기간에는 자연 유입을 봅니다. 제품 정보, 효능 문구와 공개 일정은 브랜드 담당자 확인을 거치는 것으로 설정했습니다.</p>
     </section>
 
     <section id="report">
-      <h2>트래픽과 댓글을 다음 글에 쓰는 법</h2>
-      <p class="text">게시 24시간에는 댓글을 확인하고, 게시 7일 차에는 열람·저장·댓글을 기록합니다. 검색 유입이 계정 통계에 표시되면 함께 적습니다. 저장률은 저장 수를 열람 수로 나눕니다.</p>
-      <div class="scroll spaced" role="region" tabindex="0" aria-label="게시물 지표 기록 예시"><table><thead><tr><th scope="col">게시물</th><th scope="col">열람</th><th scope="col">저장</th><th scope="col">저장률</th><th scope="col">댓글에서 나온 질문</th></tr></thead><tbody>
-        <tr><td>사용 순서 카드</td><td>120</td><td>12</td><td>10.0%</td><td>한 번에 얼마나 쓰나요?</td></tr>
-        <tr><td>제형 영상</td><td>90</td><td>4</td><td>4.4%</td><td>선크림 전에 쓰나요?</td></tr>
+      <h2>조회수 다음으로 볼 것</h2>
+      <p class="text">24시간에는 댓글에 답하고, 7일 차에는 열람, 저장, 댓글 질문을 기록합니다. 새 계정에서는 조회수 목표치를 정하기 전에 열람 수와 함께 어떤 질문이 생겼는지 살펴봅니다.</p>
+      <div class="scroll spaced" role="region" tabindex="0" aria-label="게시물 반응의 해석과 다음 작업"><table><thead><tr><th scope="col">이런 반응이 나오면</th><th scope="col">다음 게시물에서 바꿀 점</th></tr></thead><tbody>
+        <tr><td>열람은 있는데 저장이 적을 때</td><td>마지막에 제형, 한 겹 사용량, 선크림 전 순서를 한 장으로 정리합니다.</td></tr>
+        <tr><td>‘선크림을 올리면 밀리나요?’가 반복될 때</td><td>제품명과 도포량을 공개한 조합 시연을 찍습니다. 촬영한 조합에서 보이는 현상만 설명합니다.</td></tr>
+        <tr><td>‘보습제는 언제 발라요?’가 반복될 때</td><td>초보자용 보습 순서 카드를 올리고, 메인 게시물의 고정 댓글에서 안내합니다.</td></tr>
       </tbody></table></div>
-      <p class="note">기록 양식을 보여주기 위한 예시 수치입니다. 실제 계정 운영 결과는 없습니다.</p>
-      <p class="spaced"><strong>다음 게시물 예시</strong>　사용 순서 카드에 손바닥 사용량 컷을 한 장 더 넣습니다. 형식과 게시일이 다른 두 글의 차이는 다음 글의 소재를 고르는 데만 사용합니다.</p>
+      <p class="note">주간 기록 항목은 게시일, 노트 주제, 7일 열람과 저장, 반복 질문입니다. 저장률은 저장 수를 열람 수로 나눕니다. 실제 계정 운영이나 지표 수집은 이 프로젝트에 포함되지 않았습니다.</p>
     </section>
 
     <section id="creator">
