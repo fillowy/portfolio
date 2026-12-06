@@ -519,11 +519,8 @@
         }
         .feature-project {background:#e5eee6;height:auto;}
         .feature-project .card-body {display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:1.75rem;align-items:center;}
-        .feature-visual {display:grid;place-items:center;min-height:150px;padding:1.25rem;border-radius:12px;background:linear-gradient(135deg,#ecf3e6,#b2cbbd);color:#213d35;font-size:clamp(1.3rem,2.5vw,2.1rem);font-weight:700;line-height:1.35;}
-        .feature-visual:has(img) {display:block;padding:0;overflow:hidden;background:#e7e8ef;}
-        .feature-visual img {display:block;width:100%;height:auto;}
-        .clinic-project {background:#e5ede3;}
-        .clinic-project .feature-visual {display:block;align-content:center;background:#203932;color:#f6f8e9;padding:clamp(1rem,3vw,2rem);font-size:clamp(1.05rem,2.1vw,1.65rem);}
+        .feature-visual {aspect-ratio:16 / 9; overflow:hidden; border-radius:12px; background:#e7e8ef;}
+        .feature-visual img {display:block; width:100%; height:100%; object-fit:cover;}
         .work-type {margin-bottom:.55rem;color:#4a615b;font-size:.82rem;font-weight:700;}
         .work-card .card-body {padding:1.35rem;}
         .work-card .card-title {font-size:1.2rem;margin-bottom:.6rem;}
@@ -532,7 +529,6 @@
         .work-details img {display:block;width:100%;height:auto;border-radius:8px;margin-top:.8rem;}
         @media (max-width: 767px) {
             .feature-project .card-body {grid-template-columns:1fr;padding:1.35rem;gap:1rem;}
-            .feature-visual {min-height:105px;}
         }
     </style>
 </head>
@@ -903,7 +899,7 @@
                     </div>
                 </div>
             </article>
-            <article class="card project-card feature-project clinic-project mb-4">
+            <article class="card project-card feature-project mb-4">
                 <div class="card-body">
                     <div class="feature-copy">
                         <p class="work-type">피부과 Instagram · 번체 중국어 콘텐츠</p>
@@ -911,7 +907,9 @@
                         <p class="card-text">대만·홍콩 고객이 여행 일정과 회복에 관해 상담 전에 확인할 내용을 4장 카드뉴스로 구성했습니다. 번체 게시물 원고와 문의 응대 예시를 담았습니다.</p>
                         <a href="clinic-instagram.html" class="btn btn-dark">피부과 카드뉴스 보기 <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
                     </div>
-                    <div class="feature-visual" lang="zh-Hant" aria-hidden="true">來首爾想做飛梭？<br>先把行程帶去問。</div>
+                    <div class="feature-visual">
+                        <img src="clinic-consult-scenes.jpg" alt="거울 앞에서 피부결을 살펴보는 모습과 서울 여행 일정을 수첩에 적는 모습" loading="lazy" width="1500" height="938">
+                    </div>
                 </div>
             </article>
             <div class="row g-3 g-lg-4">
