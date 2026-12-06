@@ -534,17 +534,38 @@
         .clinic-feature-visual { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; }
         .clinic-feature-visual img { display:block; width:100%; height:auto; border-radius:8px; }
         .work-archive { margin-top:2.5rem; }
-        .work-archive h3 { font-size:1.15rem; color:#253743; margin:0 0 .75rem; font-weight:700; }
-        .archive-entry { border-top:1px solid #d7e0e5; font-size:.95rem; }
-        .archive-entry:last-child { border-bottom:1px solid #d7e0e5; }
-        .archive-entry summary { padding:.85rem .15rem; cursor:pointer; color:#263943; font-weight:600; }
-        .archive-entry summary::marker { color:#53746a; }
-        .archive-entry time, .archive-date { display:inline-block; min-width:4.65rem; margin-left:.35rem; color:#52656e; font-size:.83rem; }
-        .archive-body { padding:0 1.2rem 1rem; }
-        .archive-body p { margin-bottom:.5rem; }
-        .archive-body > img { display:block; max-width:min(100%,420px); height:auto; border-radius:8px; }
-        .archive-gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr)); gap:.7rem; max-width:720px; }
-        .archive-gallery img { display:block; width:100%; height:auto; border-radius:6px; }
+        .work-archive h3 { margin:0 0 1rem; color:#253743; font-size:1.2rem; font-weight:700; }
+        .work-choices { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+        .work-choice {
+            display:flex; flex-direction:column; padding:0; overflow:hidden; text-align:left; font:inherit;
+            border:1px solid #dce5e2; border-radius:13px; background:#fff; color:#253743;
+            box-shadow:0 3px 12px rgba(30,59,48,.06); cursor:pointer;
+        }
+        .work-choice:hover, .work-choice[aria-expanded="true"] { border-color:#658579; }
+        .work-choice[aria-expanded="true"] { box-shadow:0 0 0 1px #658579; }
+        .work-choice:focus-visible { outline:3px solid #0066cc; outline-offset:3px; }
+        .work-cover { display:block; width:100%; height:clamp(90px,13vw,150px); object-fit:cover; background:#e5eee6; }
+        #work-xiaohongshu .work-cover { object-position:center 77%; }
+        #work-posters .work-cover { object-position:center 30%; }
+        .work-choice-copy { display:flex; flex:1; flex-direction:column; gap:.35rem; padding:1rem; }
+        .work-choice-copy .work-type { margin:0; }
+        .work-choice-copy strong { line-height:1.3; font-size:1.08rem; }
+        .work-description { color:#52636a; font-size:.86rem; }
+        .work-more { display:block; padding-top:.55rem; margin-top:auto; color:#315f50; font-size:.86rem; font-weight:700; }
+        .work-choice[aria-expanded="true"] .work-more i { display:inline-block; transform:rotate(180deg); }
+        .work-panel { margin-top:1rem; padding:clamp(1rem,3vw,2rem); background:#fff; border:1px solid #dce5e2; border-radius:13px; scroll-margin-top:80px; }
+        .work-panel h4 { margin:0 0 .75rem; color:#253743; font-size:1.15rem; font-weight:700; }
+        .work-panel img { display:block; max-width:100%; height:auto; border-radius:8px; }
+        .work-panel > img { max-width:min(100%,420px); }
+        .channel-detail { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,180px); gap:1rem; }
+        .archive-gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr)); gap:.7rem; }
+        @media(max-width:600px) {
+            .work-choices, .channel-detail { grid-template-columns:1fr; }
+            .work-choice { display:grid; grid-template-columns:88px minmax(0,1fr); }
+            .work-cover { height:100%; min-height:100px; }
+            .work-choice-copy { padding:.75rem; }
+            .channel-detail img { max-width:180px; }
+        }
         @media(max-width:767px) { .clinic-feature { grid-template-columns:1fr; } }
     </style>
 </head>
@@ -692,34 +713,54 @@
                     </div>
                 </a>
             </article>
-            <div class="work-archive" aria-labelledby="work-archive-title">
+            <section class="work-archive" aria-labelledby="work-archive-title">
                 <h3 id="work-archive-title">이전 작업</h3>
-                <details class="archive-entry">
-                    <summary><time datetime="2026">2026</time><span>대만·홍콩 크리에이터 협업 운영안</span></summary>
-                    <div class="archive-body"><p>가상 피부과를 대상으로 만든 협업 시안입니다. 후보별 연락 기록, 번체 DM, 내원 일정과 게시 전 검수를 정리했습니다.</p><a href="campaign.html">협업 운영안 보기</a></div>
-                </details>
-                <details class="archive-entry">
-                    <summary><time datetime="2025">2025</time><span>샤오홍슈 한국어 교육 콘텐츠</span></summary>
-                    <div class="archive-body">
-                        <p>드라마 대사에서 일상 표현을 골라 중국어 해설을 붙이고, 학습 영상으로 제작해 개인 계정에 게시했습니다. 캡처에 표시된 계정 누적 수치는 팔로워 218명, 좋아요·저장 합계 609입니다.</p>
-                        <a href="계정 사진.png">샤오홍슈 운영 화면 보기</a>
-                    </div>
-                </details>
-                <details class="archive-entry">
-                    <summary><time datetime="2025">2025</time><span>피부과 마케팅 포스터 3종</span></summary>
-                    <div class="archive-body">
-                        <p>Photoshop을 익히며 중국어권 고객을 위한 피부과 홍보 포스터, 프로그램 안내, 브랜드 소개를 제작했습니다.</p>
+                <div class="work-choices">
+                    <button class="work-choice" type="button" id="work-xiaohongshu" aria-expanded="false" aria-controls="panel-xiaohongshu">
+                        <img class="work-cover" src="계정 사진.png" alt="" loading="lazy" width="360" height="130">
+                        <span class="work-choice-copy">
+                            <span class="work-type">2025 · 개인 채널 운영</span>
+                            <strong>샤오홍슈 한국어 콘텐츠</strong>
+                            <span class="work-description">드라마 대사로 만든 생활 한국어 학습 영상</span>
+                            <span class="work-more">작업 보기 <i class="bi bi-chevron-down" aria-hidden="true"></i></span>
+                        </span>
+                    </button>
+                    <button class="work-choice" type="button" id="work-posters" aria-expanded="false" aria-controls="panel-posters">
+                        <img class="work-cover" src="스마일 피부과 포스터.png" alt="" loading="lazy" width="360" height="130">
+                        <span class="work-choice-copy">
+                            <span class="work-type">2025 · Photoshop</span>
+                            <strong>피부과 마케팅 포스터</strong>
+                            <span class="work-description">중국어 홍보·프로그램·브랜드 안내 포스터 3종</span>
+                            <span class="work-more">작업 보기 <i class="bi bi-chevron-down" aria-hidden="true"></i></span>
+                        </span>
+                    </button>
+                    <button class="work-choice" type="button" id="work-translation" aria-expanded="false" aria-controls="panel-translation">
+                        <img class="work-cover" src="통역.jpg" alt="" loading="lazy" width="360" height="130">
+                        <span class="work-choice-copy">
+                            <span class="work-type">2022–2025 · 한중 현지화</span>
+                            <strong>기업 통역과 콘텐츠 번역</strong>
+                            <span class="work-description">기업 현장 통역과 웹툰·자막 번역</span>
+                            <span class="work-more">작업 보기 <i class="bi bi-chevron-down" aria-hidden="true"></i></span>
+                        </span>
+                    </button>
+                </div>
+                <section class="work-panel" id="panel-xiaohongshu" aria-labelledby="detail-xiaohongshu" hidden>
+                    <h4 id="detail-xiaohongshu">샤오홍슈 한국어 콘텐츠</h4>
+                    <div class="channel-detail"><div><p>드라마 대사에서 일상 표현을 골라 중국어 해설을 붙이고, 학습 영상으로 제작해 개인 계정에 게시했습니다. 캡처에 표시된 계정 누적 수치는 팔로워 218명, 좋아요·저장 합계 609입니다.</p>
+                        <a href="계정 사진.png">샤오홍슈 운영 화면 보기</a></div><a href="계정 사진.png"><img src="계정 사진.png" alt="샤오홍슈 계정과 게시물 화면 확대" width="1206" height="2246" loading="lazy"></a></div>
+                </section>
+                <section class="work-panel" id="panel-posters" aria-labelledby="detail-posters" hidden>
+                    <h4 id="detail-posters">피부과 마케팅 포스터</h4>
+                    <p>Photoshop을 익히며 중국어권 고객을 위한 피부과 홍보 포스터, 프로그램 안내, 브랜드 소개를 제작했습니다.</p>
                         <div class="archive-gallery">
                             <a href="스마일 피부과 포스터.png"><img src="스마일 피부과 포스터.png" alt="피부과 홍보 포스터 크게 보기" loading="lazy"></a>
                             <a href="微笑焕颜项目介绍.png"><img src="微笑焕颜项目介绍.png" alt="피부과 프로그램 안내 포스터 크게 보기" loading="lazy"></a>
                             <a href="微笑皮肤科.png"><img src="微笑皮肤科.png" alt="피부과 브랜드 소개 포스터 크게 보기" loading="lazy"></a>
                         </div>
-                    </div>
-                </details>
-                <details class="archive-entry">
-                    <summary><span class="archive-date">2022–25</span><span>기업 통역과 콘텐츠 번역</span></summary>
-                    <div class="archive-body">
-                        <ul class="mt-2 ps-3 small">
+                </section>
+                <section class="work-panel" id="panel-translation" aria-labelledby="detail-translation" hidden>
+                    <h4 id="detail-translation">기업 통역과 콘텐츠 번역</h4>
+                    <ul class="mt-2 ps-3 small">
                                     <li>2025년 DN솔루션즈 중국법인 대리상대회 법인장 수행 통역</li>
                                     <li>2024~2025년 DN솔루션즈 중국법인 실무 보고서 번역</li>
                                     <li>2022~2024년 K팝 콘텐츠 자막 번역</li>
@@ -727,9 +768,8 @@
                                     <li>2022년 한국 연예 뉴스 기사 번역</li>
                                 </ul>
                                 <img src="통역.jpg" loading="lazy" alt="기업 통역 현장 사진">
-                    </div>
-                </details>
-            </div>
+                </section>
+            </section>
         </div>
     </section>
 
@@ -1000,6 +1040,27 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     
     <script>
+        // Show the chosen project below the entire card row.
+        const workChoices = document.querySelector('.work-choices');
+        workChoices.addEventListener('click', (event) => {
+            const choice = event.target.closest('.work-choice');
+            if (!choice) return;
+
+            const shouldOpen = choice.getAttribute('aria-expanded') === 'false';
+            workChoices.querySelectorAll('.work-choice').forEach((button) => {
+                const expanded = button === choice && shouldOpen;
+                button.setAttribute('aria-expanded', String(expanded));
+                document.getElementById(button.getAttribute('aria-controls')).hidden = !expanded;
+            });
+
+            if (shouldOpen) {
+                const panel = document.getElementById(choice.getAttribute('aria-controls'));
+                if (panel.getBoundingClientRect().top > window.innerHeight - 140) {
+                    panel.scrollIntoView({ block: 'start' });
+                }
+            }
+        });
+
         // Smooth scroll for navigation links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
