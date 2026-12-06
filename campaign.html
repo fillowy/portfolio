@@ -1,184 +1,70 @@
 <!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="가상 화장품 브랜드 LUMEVEN FORM의 밀크 토너 샤오홍슈 자사 계정 운영 기획">
-  <title>LUMEVEN FORM | 밀크 토너의 제형을 보여주는 샤오홍슈 기획</title>
-  <style>
-    :root { color-scheme: light; --ink:#222943; --muted:#525a68; --line:#d9dce3; --paper:#fff; --tint:#eef1f7; }
-    * { box-sizing:border-box; }
-    html { scroll-padding-top:18px; }
-    body { margin:0; background:#fbfaf8; color:var(--ink); font:16px/1.65 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif; word-break:keep-all; overflow-wrap:anywhere; }
-    a { color:#2e4578; text-underline-offset:.2em; }
-    a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible { outline:3px solid #334d84; outline-offset:3px; }
-    .wrap { width:min(100%,1000px); margin-inline:auto; padding-inline:clamp(17px,5vw,51px); }
-    .top { display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px 15px; border-bottom:1px solid var(--line); padding-block:14px; color:var(--muted); font-size:.86rem; }
-    .top a { text-decoration:none; font-weight:700; }
-    h1,h2,h3,p,figure { margin:0; }
-    h1 { font-size:clamp(2rem,4.7vw,3.3rem); line-height:1.18; letter-spacing:-.055em; margin-block:8px 14px; }
-    h2 { margin-bottom:14px; font-size:clamp(1.43rem,3.3vw,2rem); line-height:1.25; letter-spacing:-.04em; }
-    h3 { font-size:1.08rem; margin-bottom:5px; line-height:1.4; }
-    .intro { padding-block:clamp(26px,6vw,55px); }
-    .brand { color:#3a4d77; font-size:.82rem; font-weight:750; letter-spacing:.12em; }
-    .meta { margin-top:12px; font-size:.88rem; color:var(--muted); }
-    .intro p,.text { max-width:68ch; }
-    p + p { margin-top:.55em; }
-    .feature-intro { display:grid; grid-template-columns:1fr 1.06fr; gap:clamp(18px,5vw,52px); align-items:center; }
-    .feature-copy { min-width:0; }
-    .feature-shot { position:relative; isolation:isolate; display:flex; align-items:end; aspect-ratio:4/3; background:#202844; overflow:hidden; border-radius:7px; color:#fff; }
-    .feature-shot img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:41% center; z-index:-2; }
-    .feature-shot::after { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(0deg,#171b30 0%,#1c2139c9 20%,#20253c22 46%,transparent 64%); }
-    .feature-shot figcaption { margin:0; padding:16px clamp(13px,3vw,24px); color:inherit; }
-    .feature-shot span { display:block; font-size:.66rem; letter-spacing:.13em; font-weight:730; margin-bottom:4px; }
-    .feature-shot strong { display:block; line-height:1.2; font-size:clamp(1.26rem,2.7vw,2.1rem); }
-    .view-post { display:inline-flex; gap:10px; align-items:center; margin-top:17px; padding:.48em .8em; background:#283554; color:white; border-radius:4px; text-decoration:none; font-size:.88rem; font-weight:680; }
-    .post-grid { display:grid; grid-template-columns:1.14fr 1fr; gap:16px; align-items:start; }
-    .post { border-top:3px solid #3b4f79; }
-    .hashtags { color:#334a77; font-size:.86rem; }
-    .shotlist { border-top:1px solid var(--line); }
-    .shotline { display:grid; grid-template-columns:76px minmax(0,1fr); gap:10px; align-items:start; padding:10px 0; border-bottom:1px solid var(--line); }
-    .shotline span { background:var(--tint); padding:4px 5px; border-radius:3px; text-align:center; font-weight:680; font-size:.77rem; }
-    .shotline h3 { margin-bottom:2px; font-size:.97rem; }
-    .shotline p { font-size:.88rem; color:var(--muted); }
-    .beginner { padding:12px 15px; background:#f2f1ee; border-radius:5px; }
-    .account { display:grid; grid-template-columns:1.1fr 1fr; align-items:center; gap:12px; }
-    .toc { display:flex; gap:8px 18px; flex-wrap:wrap; padding-bottom:18px; font-size:.89rem; }
-    section { border-top:1px solid var(--line); padding-block:clamp(23px,4.4vw,40px); }
-    .cols { display:grid; gap:14px; grid-template-columns:repeat(2,minmax(0,1fr)); }
-    .card { padding:clamp(13px,2.5vw,21px); background:var(--paper); border:1px solid var(--line); border-radius:6px; }
-    .sample { background:var(--tint); }
-    .spaced { margin-top:14px; }
-    .note,figcaption { font-size:.87rem; color:var(--muted); margin-top:8px; }
-    .scroll { width:100%; overflow-x:auto; }
-    table { border-collapse:collapse; width:100%; min-width:480px; font-size:.89rem; text-align:left; }
-    th,td { padding:.59em .66em; border-bottom:1px solid var(--line); vertical-align:top; }
-    th { background:var(--tint); }
-    .photo { width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; object-position:42% center; display:block; border-radius:5px; }
-    ul,ol { padding-left:1.28em; margin:.55rem 0 0; }
-    li + li { margin-top:.3rem; }
-    button { cursor:pointer; font:inherit; font-size:.88rem; background:var(--paper); color:var(--ink); border:1px solid #acb5c9; border-radius:4px; padding:.4em .7em; }
-    .copy-line { margin-top:12px; display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
-    .copy-line span { font-size:.82rem; }
-    details { margin-top:12px; }
-    summary { cursor:pointer; color:#2e4578; font-weight:650; }
-    details p { margin-top:7px; }
-    footer { border-top:1px solid var(--line); padding-block:14px 24px; font-size:.87rem; }
-    :lang(zh-CN) { word-break:normal; font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif; }
-    @media (max-width:680px) { .feature-intro, .post-grid, .account { grid-template-columns:1fr; } .feature-shot { aspect-ratio:5/4; } }
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="가상 피부과 대만·홍콩 KOL 협업 운영안. 후보 검토, 번체 연락문, 진행 기록, 내원 조율 및 콘텐츠 검수.">
+<title>가상 피부과 KOL 협업 운영안 | 임빈빈 포트폴리오</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:15px}body{margin:0;background:#f7f7f4;color:#263839;font:16px/1.65 system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}.wrap{width:min(100%,990px);margin:auto;padding-inline:clamp(16px,5vw,52px)}header .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-block:14px;font-size:.86rem}a{color:#286451;text-underline-offset:3px}button,summary{cursor:pointer}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #467d67;outline-offset:3px}.intro{background:#e4ece7;border-block:1px solid #cbd8cf;padding-block:clamp(23px,5vw,54px)}h1,h2,h3,p{margin:0}h1{font-size:clamp(2rem,5.4vw,3.6rem);line-height:1.1;letter-spacing:-.06em;margin:8px 0 13px}h2{font-size:clamp(1.4rem,3.2vw,2rem);line-height:1.25;margin-bottom:13px;letter-spacing:-.035em}h3{font-size:1.07rem;margin-bottom:7px;line-height:1.3}.eyebrow,.note,.time{color:#4c605a;font-size:.85rem}.intro p{max-width:67ch}.intro .note{margin-top:12px}.toc{display:flex;flex-wrap:wrap;gap:8px 19px;padding-block:14px;font-size:.89rem}section{border-top:1px solid #d1d9d2;padding-block:clamp(22px,4.2vw,41px)}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left;min-width:640px;font-size:.9rem}thead{background:#ebf0eb}th,td{padding:9px 10px;border-bottom:1px solid #d1d9d2;vertical-align:top}th:first-child,td:first-child{white-space:nowrap}td strong{display:block}.note{margin-top:9px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{background:white;border:1px solid #d1d9d2;border-radius:6px;padding:clamp(12px,2.5vw,20px)}.copyline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;font-size:.85rem}button{background:white;border:1px solid #9cb3a5;border-radius:4px;padding:.4em .65em;color:#263839;font:inherit}.decision{border-left:3px solid #638a75;padding:7px 12px;background:#edf3ed;margin-top:14px}details{margin-top:12px}summary{color:#286451;font-weight:690}details p{margin-top:7px}ul,ol{padding-left:1.2em;margin:.4em 0 0}li+li{margin-top:.35em}footer{padding:15px 0 24px;border-top:1px solid #d1d9d2;font-size:.87rem}:lang(zh-Hant){word-break:normal;font-family:"PingFang TC","Microsoft JhengHei",system-ui,sans-serif}@media(max-width:650px){.cols{grid-template-columns:1fr}}
+</style>
 </head>
 <body id="top">
-  <header class="wrap top"><a href="./">← 포트폴리오 홈</a><span>가상 브랜드 개인 프로젝트</span></header>
-  <main class="wrap">
-    <div class="intro feature-intro">
-      <div class="feature-copy">
-        <p class="brand">LUMEVEN FORM / 01 MILK ESSENCE TONER</p>
-        <h1>밀크 토너,<br>얼마나 묵직할까?</h1>
-        <p>우윳빛은 크림처럼 보여도, 바를 때 느낌까지 사진 한 장으로 알기는 어렵습니다. 손바닥에 덜어 흐르는 모습부터 얇게 펴지는 장면까지 이어 보여주는 샤오홍슈 브랜드 계정 기획입니다.</p>
-        <p class="meta">가상 제품 150 mL / 메인 콘텐츠는 출근 전 제형 시연</p>
-        <a class="view-post" href="#work">게시물 시안 보기 <span aria-hidden="true">↓</span></a>
-      </div>
-      <figure class="feature-shot">
-        <img src="lumeven-hero.jpg" width="1500" height="844" alt="푸른 토너 병에서 손바닥으로 우윳빛 제형을 덜어내는 장면을 연출한 게시물 표지 시안" fetchpriority="high">
-        <figcaption lang="zh-CN"><span>LUMEVEN FORM</span><strong>乳状水上脸会厚吗？<br>先看质地，再决定。</strong></figcaption>
-      </figure>
-    </div>
-    <nav class="toc" aria-label="프로젝트 목차"><a href="#work">게시물과 시안</a><a href="#research">타깃과 차별점</a><a href="#launch">4주 운영</a><a href="#report">반응과 개선</a><a href="#creator">협업 검토</a></nav>
-
-    <section id="work">
-      <h2>샤오홍슈에 올릴 첫 게시물</h2>
-      <div class="post-grid">
-        <article class="card sample post">
-          <div id="post-copy" lang="zh-CN">
-            <h3>乳状水上脸会厚吗？先看质地，再决定</h3>
-            <p>习惯用清爽型化妆水，看到乳白色就怕厚？把 LUMEVEN FORM 01 乳状水倒在掌心，先看它怎么流动，再看薄薄拍开是什么样。</p>
-            <p>赶时间的早上，可以先从薄薄一层试起。你挑乳状水时，更想看刚拍开的样子，还是叠加防晒后是什么感觉？评论告诉我们。</p>
-            <p class="hashtags">#乳状爽肤水 #妆前保湿 #质地实拍</p>
-          </div>
-          <div class="copy-line"><button type="button" id="copy-post">중국어 원고 복사</button><span id="copy-feedback" aria-live="polite"></span></div>
-        </article>
-        <div class="shotlist" aria-label="메인 게시물에 들어갈 세 장면">
-          <div class="shotline"><span lang="zh-CN">倒出来</span><div><h3>병에서 덜기</h3><p>손바닥 위에서 흐르는 제형을 가까이 보여줍니다.</p></div></div>
-          <div class="shotline"><span lang="zh-CN">拍开后</span><div><h3>한 겹 펴 바르기</h3><p>같은 조명에서 우윳빛 액이 얇게 퍼지는 모양을 보여줍니다.</p></div></div>
-          <div class="shotline"><span lang="zh-CN">上防晒前</span><div><h3>선크림 전 마무리</h3><p>바로 다음 단계로 넘어가기 전 손등과 피부 표면을 보여줍니다.</p></div></div>
-        </div>
-      </div>
-      <details class="beginner"><summary>초보자용 보조 카드 · 세안 뒤부터 선크림까지</summary>
-        <p lang="zh-CN"><strong>第一次用乳状水？</strong> 洁面后轻拍一层；觉得干时可以再用面霜，白天最后涂防晒。</p>
-        <p>이 토너를 어느 단계에 넣는지만 짧게 보여줍니다. 같은 질문이 반복되면 고정 댓글에서 이 카드로 안내합니다.</p>
-      </details>
-    </section>
-
-    <section id="research">
-      <h2>제형을 보여주는 쪽으로 잡은 이유</h2>
-      <p class="text">아침 루틴이 이미 있는 사람에게는 순서보다 <b>지금 쓰는 토너를 바꿨을 때 어떤 느낌일지</b>가 더 궁금할 수 있습니다. ‘크림처럼 무거워 보이지만 토너처럼 얇게 쓰는 제품’을 가상 제품 콘셉트로 잡았습니다. 메인 타깃은 물 토너에 익숙하면서 밀크 토너의 마무리가 궁금한 사람입니다.</p>
-      <div class="scroll spaced" role="region" tabindex="0" aria-label="경쟁 제품과 우리 게시물 표현 비교"><table>
-      <thead><tr><th scope="col">참고 제품</th><th scope="col">공식 제품 소개에서 본 점</th><th scope="col">우리 게시물에 반영한 내용</th></tr></thead>
-      <tbody><tr><td>라네즈 크림 스킨</td><td>밀크 타입을 제형의 특징으로 소개합니다. <a href="#src-laneige">출처</a></td><td>우윳빛을 표지에서 보여주고, 덜었을 때 흐르는 모습까지 이어서 담습니다.</td></tr>
-      <tr><td>큐렐 수분 토너 Ⅱ</td><td>중국 공식 페이지에 1회 사용량이 나와 있습니다. <a href="#src-curel">출처</a></td><td>한 겹을 손등에 펴 바르는 장면으로 처음 쓰는 사람이 양을 가늠할 수 있게 합니다.</td></tr></tbody>
-      </table></div>
-      <p class="note">경쟁 제품과의 차이는 콘텐츠가 답하는 질문입니다. 제형 시연은 가상 제품 설정이며 보습 지속력, 흡수 속도, 밀림 여부는 시험으로 확인하기 전까지 광고 문구에 쓰지 않습니다.</p>
-      <details><summary>샤오홍슈에서 더 확인할 질문</summary><p><span lang="zh-CN">乳状爽肤水黏不黏、妆前保湿搓泥</span>로 검색해 각각 관련 노트 5개의 표지와 댓글을 기록합니다. ‘끈적임’, ‘선크림을 덧발랐을 때 느낌’, ‘사용량’ 중 어떤 질문이 반복되는지 확인해 다음 게시물 소재를 고릅니다.</p></details>
-    </section>
-
-    <section id="launch">
-      <h2>브랜드 계정의 첫 4주</h2>
-      <div class="account card"><div><h3>계정 소개 초안</h3><p lang="zh-CN"><strong>LUMEVEN FORM 护肤</strong><br>分享 01 乳状水的质地和日常叠涂。关于肤感、用量和搭配，欢迎留言。</p></div><p class="note">이름과 로고, 브랜드 정보와 전문 계정 요건을 확인한 뒤 개설하는 설정입니다.</p></div>
-      <div class="scroll spaced" role="region" aria-label="4주 운영 일정" tabindex="0"><table><thead><tr><th scope="col">주차</th><th scope="col">할 일</th><th scope="col">남길 작업물</th></tr></thead><tbody>
-        <tr><td>1주</td><td>경쟁 제품과 검색 질문을 정리하고 계정 소개, 게시물 제목, 표지 문구를 작성합니다.</td><td>질문 목록, 브랜드 계정 소개</td></tr>
-        <tr><td>2주</td><td>‘밀크 토너가 묵직할까?’를 제목으로 제형을 보여주는 게시물을 엽니다. 댓글에서 다음에 보고 싶은 장면을 묻습니다.</td><td>메인 게시물 1건</td></tr>
-        <tr><td>3주</td><td>반복 질문에 답하는 게시물 1건과 초보자용 보습 순서 카드 1건을 준비합니다. 제품의 좋은 점은 각 단계에서 어떻게 쓰는지 한 줄로 설명합니다.</td><td>댓글 답변 콘텐츠와 초보자 카드</td></tr>
-        <tr><td>4주</td><td>게시 후 같은 기간의 열람과 저장, 댓글 질문을 확인하고 재촬영할 장면 하나를 정합니다.</td><td>주간 기록표, 다음 주 게시물 초안</td></tr>
-      </tbody></table></div>
-    </section>
-
-    <section id="report">
-      <h2>조회수 다음으로 볼 것</h2>
-      <p class="text">24시간에는 댓글에 답하고, 7일 차에는 열람, 저장, 댓글 질문을 기록합니다. 새 계정에서는 조회수 목표치를 정하기 전에 열람 수와 함께 어떤 질문이 생겼는지 살펴봅니다.</p>
-      <div class="scroll spaced" role="region" tabindex="0" aria-label="게시물 반응의 해석과 다음 작업"><table><thead><tr><th scope="col">이런 반응이 나오면</th><th scope="col">다음 게시물에서 바꿀 점</th></tr></thead><tbody>
-        <tr><td>열람은 있는데 저장이 적을 때</td><td>마지막에 제형, 한 겹 사용량, 선크림 전 순서를 한 장으로 정리합니다.</td></tr>
-        <tr><td>‘선크림을 올리면 밀리나요?’가 반복될 때</td><td>제품명과 도포량을 공개한 조합 시연을 찍습니다. 촬영한 조합에서 보이는 현상만 설명합니다.</td></tr>
-        <tr><td>‘보습제는 언제 발라요?’가 반복될 때</td><td>초보자용 보습 순서 카드를 올리고, 메인 게시물의 고정 댓글에서 안내합니다.</td></tr>
-      </tbody></table></div>
-      <p class="note">주간 기록 항목은 게시일, 노트 주제, 7일 열람과 저장, 반복 질문입니다. 저장률은 저장 수를 열람 수로 나눕니다. 실제 계정 운영이나 지표 수집은 이 프로젝트에 포함되지 않았습니다.</p>
-    </section>
-
-    <section id="creator">
-      <h2>크리에이터 협업은 언제 볼까</h2>
-      <p class="text">자사 계정에서 같은 질문이 두 번 이상 나오면, 그 질문을 자기 루틴 안에서 보여줄 수 있는 크리에이터를 찾아봅니다. 처음에는 샘플 협업 1건의 가능성을 검토하고, 실제 진행은 브랜드 승인 후 샤오홍슈 蒲公英의 자격·표기 요건을 확인합니다.</p>
-      <details><summary>문의 전 확인할 항목</summary><p>최근 게시물의 주제와 댓글, 제품 시연 방식, 협업비와 광고 표기, 게시 일정 및 이미지 재사용 가능 범위를 확인합니다. 섭외 결과와 견적은 이 기획에서 가정하지 않았습니다.</p></details>
-    </section>
-
-    <section id="sources">
-      <h2>참고 자료</h2>
-      <ul>
-        <li><a href="https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962323.html">중국 국가통계국, 2025년 소비재 소매 통계</a></li>
-        <li id="src-laneige"><a href="https://int.laneige.com/products/cream-skin-cerapeptide-refiner">라네즈 공식 제품 페이지, 크림 스킨</a></li>
-        <li id="src-curel"><a href="https://www.kao.com/cn/products/curel/crl_lotion_01/">가오 중국 공식 제품 페이지, 큐렐 수분 토너 Ⅱ</a></li>
-        <li><a href="https://e.xiaohongshu.com/m/product">샤오홍슈 공식 비즈니스 제품 안내</a> 및 <a href="https://pgy.xiaohongshu.com/faq">蒲公英 도움말</a></li>
-      </ul>
-    </section>
-  </main>
-  <footer class="wrap"><a href="#top">맨 위로 ↑</a></footer>
-  <script>
-    const copyButton = document.querySelector('#copy-post');
-    const feedback = document.querySelector('#copy-feedback');
-    copyButton.addEventListener('click', async () => {
-      const post = document.getElementById('post-copy');
-      const text = Array.from(post.children, item => item.textContent.trim()).join('\n\n');
-      try {
-        await navigator.clipboard.writeText(text);
-        feedback.textContent = '원고를 복사했어요.';
-      } catch {
-        const range = document.createRange();
-        range.selectNodeContents(post);
-        const selection = window.getSelection();
-        selection.removeAllRanges();
-        selection.addRange(range);
-        feedback.textContent = '원고를 선택했어요. 복사 단축키를 사용하세요.';
-      }
-    });
-  </script>
-</body>
-</html>
+<header><div class="wrap"><a href="./">← 포트폴리오 홈</a><span>개인 프로젝트 / 병원과 협업 기록은 가상 설정</span></div></header>
+<main>
+<div class="intro"><div class="wrap"><p class="eyebrow">대만·홍콩 Instagram KOL</p><h1>피부과 리프팅 KOL 협업 운영안</h1><p>서울 여행 중 리프팅 상담을 알아보는 대만·홍콩 고객을 대상으로, 크리에이터 1명과 상담 준비 콘텐츠를 만든다는 설정입니다. 후보 찾기부터 중국어 연락, 내원 일정 조율, 게시 전 검수까지의 업무를 기록했습니다.</p><p class="note">병원에서 해 본 중화권 콘텐츠 기획 업무를 바탕으로 재구성했습니다. 후보·회신·일정은 모두 모의 기록입니다.</p></div></div>
+<div class="wrap">
+<nav class="toc" aria-label="프로젝트 목차"><a href="#contacts">후보와 연락 기록</a><a href="#message">번체 연락문</a><a href="#handoff">운영과 검수</a><a href="#review">게시 후 기록</a></nav>
+<section id="contacts">
+<h2>후보 3명, 첫 협의 대상 1명</h2>
+<p>한국 여행 일정을 구체적으로 보여주는지, 번체 댓글에 답하는지, 협찬 게시물의 표기가 명확한지를 먼저 봤습니다. 운영안에서는 최근 콘텐츠 5건을 같은 기준으로 검토합니다.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="가상의 KOL 후보 및 연락 이력"><table id="contact-log"><thead><tr><th scope="col">후보</th><th scope="col">맞는 이유</th><th scope="col">접촉·회신 예시</th><th scope="col">다음 할 일</th></tr></thead><tbody>
+<tr><td><strong>TW-01</strong>대만 / 서울 여행</td><td>이동 시간과 촬영 일정을 설명하는 여행 릴스 형식</td><td>D1 Instagram DM 발송. D3 내원 가능 요일과 스토리 추가비 회신.</td><td><strong>우선 협의</strong>D5 초안 기한과 게시 전 검수 조건을 서면으로 묻기.</td></tr>
+<tr><td><strong>HK-01</strong>홍콩 / 뷰티</td><td>번체 중국어로 댓글 질문을 정리해 답하는 형식</td><td>D1 이메일 발송. D4 시술 후기를 중심으로 구성하길 원한다는 회신.</td><td><strong>보류</strong>상담 준비형 콘텐츠로 범위를 바꿀 수 있는지 확인.</td></tr>
+<tr><td><strong>TW-02</strong>대만 / 일상</td><td>일상 동선과 장소를 짧게 보여주는 브이로그 형식</td><td>D2 Instagram DM 발송. D6 한 번 후속 문의. D8까지 회신 없음.</td><td><strong>종료</strong>이번 일정에서 제외하고 기록을 남김.</td></tr>
+</tbody></table></div>
+<p class="decision"><strong>TW-01부터 연락을 이어가는 이유</strong>　팔로워 수보다 여행 날짜와 상담 준비물을 자연스럽게 설명할 수 있는지가 중요했습니다. 견적·권한 확인과 병원 승인이 끝나면 내원 일정을 잡는 설정입니다.</p>
+<div class="copyline"><button type="button" id="download-log">모의 연락 기록 CSV 받기</button></div>
+</section>
+<section id="message">
+<h2>번체 중국어 첫 연락</h2>
+<div class="cols">
+<div class="card"><h3>Instagram DM 예시</h3><p id="dm-copy" lang="zh-Hant">你好！我們正在規劃一則給台灣旅客看的首爾拉提諮詢內容。想參考你平常整理行程的方式，從到院動線、要帶的問題和醫師諮詢前的準備切入。方便提供近期來首爾的日期、Reel／限動分項報價，以及初稿能否在發布前確認嗎？是否適合療程由醫師評估，拍攝與發布範圍會先以書面確認。謝謝！</p><div class="copyline"><button type="button" id="copy-dm">연락문 복사</button><span id="copy-status" aria-live="polite"></span></div></div>
+<div class="card"><h3>회신이 오면 확인할 것</h3><ul><li>서울 체류일, 내원 가능 시간과 병원 창구</li><li>릴스 1건과 스토리 1건의 별도 견적, 초안 마감과 수정 1회</li><li>촬영 공간, 출연 동의, 게시 계정과 게시 기간</li><li>병원 계정 재게시 여부와 기간, 유료 광고 사용의 별도 조건</li></ul></div>
+</div>
+</section>
+<section id="handoff">
+<h2>내원 당일과 게시 전 업무</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="협업 과정과 업무 담당"><table><thead><tr><th scope="col">단계</th><th scope="col">코디네이터가 챙길 일</th><th scope="col">확인 주체</th></tr></thead><tbody>
+<tr><td>방문 전</td><td>체류일과 촬영 시간을 정리하고, 상담 장면은 참여자 동의와 촬영 허용 범위를 확인합니다.</td><td>병원 담당자 / 크리에이터</td></tr>
+<tr><td>내원</td><td>접수와 상담 시간을 안내하고 의료진과 번체 중국어로 소통을 돕습니다. 적합성 평가 후 시술 여부를 정하며, 일정 변경은 연락 기록에 남깁니다.</td><td>의료진 / 코디네이터</td></tr>
+<tr><td>촬영</td><td>외관·대기 공간·상담 준비물처럼 허용된 장면을 담습니다. 다른 환자와 진료 자료가 화면에 들어오면 제외합니다.</td><td>크리에이터 / 현장 담당자</td></tr>
+<tr><td>초안</td><td>번체 자막, 기관과 시술명, 광고 표시, 사용권을 확인합니다. 필요한 의료광고 심의와 관계자 승인까지 확인한 뒤 게시 일정을 확정합니다.</td><td>병원 검수 담당 / 의료진</td></tr>
+</tbody></table></div>
+<details><summary>릴스 촬영 구성 초안</summary><p>0–5초 서울 일정과 방문 이유 → 5–15초 준비한 질문과 이동 동선 → 15–25초 상담 때 확인할 순서 → 마지막 화면에 상담 질문 저장 안내. 실제 시술 화면, 결과 비교, 협찬 체험담의 사용 가능 여부는 게시 전 검수 대상으로 두며 이 초안에는 넣지 않았습니다.</p></details>
+</section>
+<section id="review">
+<h2>게시가 진행되면 남길 기록</h2>
+<p>게시 후 24시간과 7일에 같은 게시물의 도달, 저장, 게시물에서 유입된 문의를 기록합니다. 문의는 일정, 상담 절차, 회복 안내로 분류합니다. 회복 기간처럼 의료진 판단이 필요한 질문은 코디네이터가 단정해 답하지 않습니다.</p>
+<p class="note">이 페이지는 섭외와 운영 산출물을 보여주는 기획입니다. 실명, 실제 병원 일정, 확정 계약, 시술 사진이나 성과 수치는 사용하지 않았습니다.</p>
+</section>
+<section id="reference"><h2>게시 전 확인 자료</h2><ul><li><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1032850397">국가법령정보센터 의료법 제56조</a></li><li><a href="https://secure.facebook.com/business/instagram/collaborate-with-creators">Instagram 브랜드 협업 표시 안내</a></li></ul></section>
+</div></main><footer><div class="wrap"><a href="#top">맨 위로</a></div></footer>
+<script>
+const copy = document.querySelector('#copy-dm');
+const status = document.querySelector('#copy-status');
+copy.addEventListener('click', async () => {
+  const message = document.querySelector('#dm-copy');
+  try { await navigator.clipboard.writeText(message.textContent.trim()); status.textContent = '연락문을 복사했어요.'; }
+  catch { const range = document.createRange(); range.selectNodeContents(message); const selection = window.getSelection(); selection.removeAllRanges(); selection.addRange(range); status.textContent = '연락문을 선택했어요. 복사 단축키를 눌러주세요.'; }
+});
+document.querySelector('#download-log').addEventListener('click', () => {
+  const rows = Array.from(document.querySelectorAll('#contact-log tr'), row => Array.from(row.cells, cell => '"' + cell.innerText.replace(/\s+/g, ' ').trim().replace(/"/g, '""') + '"').join(','));
+  const file = new Blob(['\ufeff', rows.join('\r\n')], { type: 'text/csv;charset=utf-8' });
+  const url = URL.createObjectURL(file);
+  const download = document.createElement('a');
+  download.href = url;
+  download.download = 'mock-kol-contact-log.csv';
+  download.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+</script></body></html>
