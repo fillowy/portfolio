@@ -501,6 +501,19 @@
                 font-size: 2rem;
             }
         }
+        .feature-project {background:#e5eee6;height:auto;}
+        .feature-project .card-body {display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:1.75rem;align-items:center;}
+        .feature-visual {display:grid;place-items:center;min-height:150px;padding:1.25rem;border-radius:12px;background:linear-gradient(135deg,#ecf3e6,#b2cbbd);color:#213d35;font-size:clamp(1.3rem,2.5vw,2.1rem);font-weight:700;line-height:1.35;}
+        .work-type {margin-bottom:.55rem;color:#4a615b;font-size:.82rem;font-weight:700;}
+        .work-card .card-body {padding:1.35rem;}
+        .work-card .card-title {font-size:1.2rem;margin-bottom:.6rem;}
+        .work-card .card-text {font-size:.95rem;}
+        .work-details summary {cursor:pointer;color:#0059ad;font-size:.9rem;font-weight:600;}
+        .work-details img {display:block;width:100%;height:auto;border-radius:8px;margin-top:.8rem;}
+        @media (max-width: 767px) {
+            .feature-project .card-body {grid-template-columns:1fr;padding:1.35rem;gap:1rem;}
+            .feature-visual {min-height:105px;}
+        }
     </style>
 </head>
 <body>
@@ -546,7 +559,7 @@
                 <div class="col-lg-6">
                     <div class="hero-content">
                         <h1>안녕하세요<br>임빈빈입니다</h1>
-                        <p class="subtitle">중화권 뷰티 마케팅 · 한중 통번역</p>
+                        <p class="subtitle">중화권 뷰티 마케팅 · 한중 콘텐츠 현지화</p>
                         <div class="hero-info">
                             <i class="bi bi-envelope-fill"></i>imbinbin459@gmail.com
                         </div>
@@ -556,8 +569,8 @@
                         <div class="hero-info">
                             <i class="bi bi-calendar-check-fill"></i>중화권 뷰티 콘텐츠 기획 · 샤오홍슈 운영
                         </div>
-                        <a href="celimax.html" class="btn btn-light btn-hero me-3">
-                            셀리맥스 캠페인 보기
+                        <a href="#projects" class="btn btn-light btn-hero me-3">
+                            주요 프로젝트 보기
                             <i class="bi bi-arrow-right ms-2"></i>
                         </a>
                         <a href="#contact" class="btn btn-outline-light btn-hero">
@@ -576,17 +589,17 @@
     <!-- About Section -->
     <section id="about">
         <div class="container">
-            <h2 class="section-title text-center">About Me</h2>
+            <h2 class="section-title text-center">소개</h2>
             <div class="row">
                 <div class="col-lg-10 mx-auto">
                     <div class="about-content">
                         <p>
-                            중국 산동대학교 대학원에서 한국어통역을 전공하고, 한국외국어대학교 교환학생으로 활동하며 언어와 문화 이해를 넓혔습니다.
-                            지투지 국제사업실 중국팀에서 중화권 고객 응대와 한중 통역을 맡으며 뷰티 이벤트, 포스터, 영상 콘텐츠를 기획·제작했습니다.
-                            개인 샤오홍슈에서는 한국어 교육 콘텐츠를 직접 기획하고 운영했습니다.
+                            지투지 국제사업실 중국팀에서 중국·중화권 뷰티 시장을 조사하고, 이벤트와 SNS 콘텐츠를 기획·제작했습니다.
+                            샤오홍슈·위챗·라인·인스타그램 운영과 온라인 문의 응대, 나나성형외과 현장 고객관리와 한중 통역을 담당했습니다.
                         </p>
                         <p>
-                            DN솔루션즈 중국법인에서 회의 통역과 보고서 번역, 외주사 관리와 비용 정산을 담당했습니다. Photoshop과 CapCut으로 콘텐츠를 제작하고, SNS광고마케터 1급과 검색광고마케터 1급을 취득했습니다.
+                            개인 샤오홍슈에서는 한국 드라마 대사를 중국어 사용자를 위한 한국어 교육 콘텐츠로 만들었습니다.
+                            산동대학교에서 한국어통역 석사를 마쳤고, DN솔루션즈 중국법인에서 한중 통번역과 외주사 협업을 경험했습니다.
                         </p>
                         
                         <div class="core-competency">
@@ -601,7 +614,7 @@
                             </div>
                             <div class="competency-item">
                                 <i class="bi bi-check-circle-fill"></i>
-                                <span>병원코디네이터 · 컴퓨터활용능력 2급 자격증 보유</span>
+                                <span>SNS광고마케터 1급 · 검색광고마케터 1급</span>
                             </div>
                             <div class="competency-item">
                                 <i class="bi bi-check-circle-fill"></i>
@@ -609,21 +622,18 @@
                             </div>
                             <div class="competency-item">
                                 <i class="bi bi-check-circle-fill"></i>
-                                <span>D-10 비자 보유</span>
+                                <span>뷰티 포스터 제작 · 숏폼 촬영 및 편집</span>
                             </div>
                         </div>
                         
-                        <h5 class="mt-5 mb-3">Skills</h5>
+                        <h5 class="mt-4 mb-3">언어와 제작 도구</h5>
                         <div>
                             <span class="skill-badge">중국어</span>
                             <span class="skill-badge">한국어</span>
                             <span class="skill-badge">영어</span>
-                            <span class="skill-badge">TOEIC 885점</span>
-                            <span class="skill-badge">TOEIC Speaking Advanced Low</span>
-                            <span class="skill-badge">TOPIK 6급</span>
-                            <span class="skill-badge">통역</span>
-                            <span class="skill-badge">번역</span>
                             <span class="skill-badge">Adobe Photoshop</span>
+                            <span class="skill-badge">CapCut</span>
+                            <span class="skill-badge">Figma</span>
                             <span class="skill-badge">Microsoft Excel</span>
                         </div>
                     </div>
@@ -668,9 +678,10 @@
                         <h5>지투지 국제사업실 중국팀 · 글로벌마케팅</h5>
                         <div class="date">2025.12 ~ 재직 중 · 2026.12 이력서 기준</div>
                         <ul>
-                            <li>중국·중화권 뷰티 시장 조사, 이벤트 기획 및 포스터·영상 제작</li>
+                            <li>해외 성형외과·피부과 시장과 국내 시술·이벤트 동향 조사</li>
+                            <li>중국·중화권 대상 뷰티 이벤트 기획, 홍보 포스터 제작 및 영상 촬영·편집</li>
                             <li>샤오홍슈·위챗·라인·인스타그램 운영 및 온라인 고객 응대</li>
-                            <li>나나성형외과 현장 한중 통역, 고객 관리 및 일정 조율</li>
+                            <li>나나성형외과 방문 상담부터 시술·사후 안내까지 한중 통역, 고객 요청 대응 및 일정 조율</li>
                         </ul>
                     </div>
                     <div class="timeline-item">
@@ -764,12 +775,12 @@
                         <!-- 언어능력 -->
                         <div class="col-md-3">
                             <div class="timeline-item">
-                                <h5>TOEIC Speaking</h5>
+                                <h5>TOEIC Speaking 응시 기록</h5>
                                 <div class="date">2024.10</div>
                                 <div>160점 · Advanced Low급</div>
                             </div>
                             <div class="timeline-item">
-                                <h5>TOEIC</h5>
+                                <h5>TOEIC 응시 기록</h5>
                                 <div class="date">2024.04</div>
                                 <div>885점</div>
                             </div>
@@ -782,6 +793,17 @@
                         
                         <!-- 자격증 -->
                         <div class="col-md-5">
+                            <div class="timeline-item">
+                                <h5>마케팅 · 콘텐츠 제작</h5>
+                                <div>SNS광고마케터 1급 · 2026.03</div>
+                                <div>검색광고마케터 1급 · 2026.07</div>
+                                <div>GTQ포토샵 1급 · 2025.12</div>
+                            </div>
+                            <div class="timeline-item">
+                                <h5>의료통역 · 행사 기획</h5>
+                                <div>의료통역능력검정시험 최종합격 · 2026.11</div>
+                                <div>컨벤션기획사 2급 · 2026.09</div>
+                            </div>
                             <div class="timeline-item">
                                 <h5>컴퓨터활용능력 2급</h5>
                                 <div class="date">2025.11</div>
@@ -833,114 +855,71 @@
     </section>
 
     <!-- Projects Section -->
-    <section id="projects">
+    <section id="projects" aria-labelledby="projects-title">
         <div class="container">
-            <h2 class="section-title text-center">주요 프로젝트</h2>
-            <div class="card project-card mb-4">
-                <div class="card-body" style="background-color: #e5eee6;">
-                    <p class="small text-uppercase mb-2">샤오홍슈 · 개인 모의 기획</p>
-                    <h3 class="card-title">한 겹, 두 겹. 셀리맥스 중국 캠페인</h3>
-                    <p class="card-text">크리미 토너의 사용감을 비교하는 샤오홍슈 캠페인입니다. 중국 시장과 경쟁 콘텐츠 조사부터 크리에이터 후보 선정, 중국어 협업 제안, 콘텐츠 콘티와 성과 측정까지 설계했습니다.</p>
-                    <a href="celimax.html" class="btn btn-dark">캠페인 기획안 보기 <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+            <h2 class="section-title" id="projects-title">주요 프로젝트</h2>
+            <article class="card project-card feature-project mb-4">
+                <div class="card-body">
+                    <div class="feature-copy">
+                        <p class="work-type">개인 모의 기획 · 가상 K-뷰티 브랜드</p>
+                        <h3 class="card-title">한 겹, 두 겹. 중국 샤오홍슈 론칭 캠페인</h3>
+                        <p class="card-text">가상의 밀크 토너를 주제로 시장·경쟁 콘텐츠 조사, 크리에이터 후보 비교, 중국어 협업 제안, 30초 콘티와 4주 운영안을 설계했습니다.</p>
+                        <a href="campaign.html" class="btn btn-dark">캠페인 기획안 보기 <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+                    </div>
+                    <div class="feature-visual" aria-hidden="true">
+                        <span lang="zh-CN">妆前乳状水<br>一层还是两层？</span>
+                    </div>
                 </div>
-            </div>
-            <div class="row g-4 mb-4">
-                <!-- 통번역 실무 경험 -->
-                <div class="col-lg-6">
-                    <div class="card project-card">
-                        <div class="project-img" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
-                            <i class="bi bi-translate" style="font-size: 5rem;"></i>
-                        </div>
+            </article>
+            <div class="row g-3 g-lg-4">
+                <div class="col-md-6 col-lg-4">
+                    <article class="card project-card work-card">
                         <div class="card-body">
-                            <h5 class="card-title">통번역 실무 경험</h5>
-                            <p class="card-text">
-                                다양한 분야에서 축적한 한중 통번역 실무 경험을 바탕으로 
-                                정확하고 자연스러운 언어 전달을 수행했습니다.
-                            </p>
-                            <div class="project-features">
-                                <h6>주요 프로젝트</h6>
-                                <ul>
-                                    <li><strong>2025년</strong> DNSC 대리상대회 법인장 수행 통역</li>
-                                    <li><strong>2024~2025년</strong> DNSC 실무 보고서 번역</li>
-                                    <li><strong>2022~2024년</strong> K팝 콘텐츠 자막 번역</li>
-                                    <li><strong>2022~2023년</strong> 한국 웹툰 번역</li>
-                                    <li><strong>2022~2023년</strong> 한국 정치 시사 번역</li>
-                                    <li><strong>2022년</strong> 한국 연예계 뉴스 기사 번역</li>
+                            <p class="work-type">개인 채널 운영 · 2025.07 시작</p>
+                            <h3 class="card-title">샤오홍슈 한국어 콘텐츠</h3>
+                            <p class="card-text">한국 드라마 대사에서 일상 표현을 고르고, 중국어 설명을 붙여 학습 영상으로 기획·제작했습니다.</p>
+                            <details class="work-details">
+                                <summary>운영 화면 보기</summary>
+                                <img src="계정 사진.png" loading="lazy" alt="샤오홍슈 한국어 교육 채널 운영 화면">
+                                <p class="project-note">2025년 10월 28일 기준 화면</p>
+                            </details>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <article class="card project-card work-card">
+                        <div class="card-body">
+                            <p class="work-type">개인 디자인 작업 · Photoshop</p>
+                            <h3 class="card-title">피부과 홍보 포스터</h3>
+                            <p class="card-text">중국어 사용자를 위한 피부과 홍보 포스터 3종의 문안과 레이아웃을 구성했습니다.</p>
+                            <details class="work-details">
+                                <summary>포스터 3종 보기</summary>
+                                <img src="스마일 피부과 포스터.png" loading="lazy" alt="피부과 홍보 포스터">
+                                <img src="微笑焕颜项目介绍.png" loading="lazy" alt="피부과 프로그램 소개 포스터">
+                                <img src="微笑皮肤科.png" loading="lazy" alt="피부과 브랜드 소개 포스터">
+                            </details>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <article class="card project-card work-card">
+                        <div class="card-body">
+                            <p class="work-type">실무 프로젝트 · 한중 현지화</p>
+                            <h3 class="card-title">기업 통역과 콘텐츠 번역</h3>
+                            <p class="card-text">DN솔루션즈 중국법인의 대리상대회 수행 통역과 보고서 번역, 왕이유다오의 한국 웹툰 중국어 번역을 진행했습니다.</p>
+                            <details class="work-details">
+                                <summary>작업 이력과 현장 사진 보기</summary>
+                                <ul class="mt-2 ps-3 small">
+                                    <li>2025년 DN솔루션즈 중국법인 대리상대회 법인장 수행 통역</li>
+                                    <li>2024~2025년 DN솔루션즈 중국법인 실무 보고서 번역</li>
+                                    <li>2022~2024년 K팝 콘텐츠 자막 번역</li>
+                                    <li>2022~2023년 한국 웹툰 및 정치·시사 번역</li>
+                                    <li>2022년 한국 연예 뉴스 기사 번역</li>
                                 </ul>
-                            </div>
-                            <div class="mt-4">
-                                <img src="통역.jpg" alt="통역 경험" style="width: 100%; border-radius: 10px;">
-                            </div>
-                            <div class="mt-3">
-                                <span class="project-tag">통역</span>
-                                <span class="project-tag">번역</span>
-                                <span class="project-tag">중국어</span>
-                                <span class="project-tag">한국어</span>
-                            </div>
+                                <img src="통역.jpg" loading="lazy" alt="기업 통역 현장 사진">
+                            </details>
                         </div>
-                    </div>
-                </div>
-
-                <!-- 샤오홍슈 한국어 교육 콘텐츠 채널 -->
-                <div class="col-lg-6">
-                    <div class="card project-card">
-                        <div class="project-img" style="background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);">
-                            <i class="bi bi-camera-video" style="font-size: 5rem;"></i>
-                        </div>
-                        <div class="card-body">
-                            <h5 class="card-title">샤오홍슈 한국어 교육 콘텐츠 채널</h5>
-                            <div class="d-flex align-items-center mb-2" style="gap: 10px;">
-                                <img src="한정보.jpg" alt="샤오홍슈 계정 사진" style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover; border: 2px solid #ddd;">
-                                <div>
-                                    <div><strong>시작일:</strong> 2025년 7월 1일</div>
-                                </div>
-                            </div>
-                            <p class="card-text" style="margin-top: 0.5rem;">
-                                중국어 사용자를 대상으로 한국어 교육 콘텐츠를 제공하는 샤오홍슈 계정을 직접 운영하고 있습니다. 
-                                한국 드라마 속 대사를 기반으로 일상생활에서 바로 활용할 수 있는 유용한 표현을 공유하며, 
-                                자연스러운 한국어 학습을 돕는 콘텐츠를 제작하고 있습니다.
-                            </p>
-                            <div class="mt-3">
-                                <img src="계정 사진.png" alt="샤오홍슈 계정" style="width: 100%; border-radius: 10px;">
-                                <p class="project-note mt-2">2025년 10월 28일 기준</p>
-                            </div>
-                            <div class="mt-3">
-                                <span class="project-tag">마케팅</span>
-                                <span class="project-tag">콘텐츠 기획</span>
-                                <span class="project-tag">소셜 미디어</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- 피부과 마케팅 포스터 디자인 -->
-            <div class="row g-4">
-                <div class="col-lg-12">
-                    <div class="card project-card">
-                        <div class="project-img" style="background: linear-gradient(135deg, #4ecdc4 0%, #44a08d 100%); height: 200px;">
-                            <i class="bi bi-image" style="font-size: 4rem;"></i>
-                        </div>
-                        <div class="card-body">
-                            <h5 class="card-title">피부과 마케팅 포스터 디자인</h5>
-                            <p class="card-text">
-                                Adobe Photoshop을 학습하는 과정에서 제작한 피부과 마케팅 포스터 작품입니다. 
-                                디자인 툴 활용 능력을 향상시키고 시각적 커뮤니케이션 역량을 기르기 위해 
-                                실무에 가까운 프로젝트를 직접 기획하고 실행했습니다.
-                            </p>
-                            <div class="project-img-grid">
-                                <img src="스마일 피부과 포스터.png" alt="피부과 포스터 1">
-                                <img src="微笑焕颜项目介绍.png" alt="피부과 포스터 2">
-                                <img src="微笑皮肤科.png" alt="피부과 포스터 3">
-                            </div>
-                            <div class="mt-3">
-                                <span class="project-tag">마케팅</span>
-                                <span class="project-tag">디자인</span>
-                                <span class="project-tag">Adobe Photoshop</span>
-                                <span class="project-tag">브랜딩</span>
-                            </div>
-                        </div>
-                    </div>
+                    </article>
                 </div>
             </div>
         </div>
@@ -970,7 +949,7 @@
                         <i class="bi bi-calendar-check-fill"></i>
                         <div>
                             <strong>근무 가능 여부</strong><br>
-                            D-10 비자 보유 · 즉시 근무 가능
+                            D-10 비자 보유 · 2026.12 이력서 기준
                         </div>
                     </div>
                 </div>
@@ -981,7 +960,7 @@
     <!-- Footer -->
     <footer>
         <div class="container text-center">
-            <p class="mb-0">&copy; 2025 Lin Binbin Portfolio. All rights reserved.</p>
+            <p class="mb-0">&copy; 2026 Lin Binbin Portfolio. All rights reserved.</p>
         </div>
     </footer>
 
